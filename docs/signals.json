@@ -1,43 +1,14 @@
 {
  "updated": {
-  "data_date": "2026-12-07",
-  "run_at": "2026-12-07 12:03"
+  "data_date": "2026-12-08",
+  "run_at": "2026-12-08 16:21"
  },
  "stats": {
   "universe": 3696,
   "downloaded": 3696,
-  "liquid": 1638
+  "liquid": 1648
  },
  "signals": [
-  {
-   "code": "1332",
-   "name": "ニッスイ",
-   "market": "プライム",
-   "sector": "水産・農林業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1112.0,
-   "change": 0.6334841628959254,
-   "turnover": 2130045772.5,
-   "cost": 111200.0,
-   "fund": {
-    "per": 12.792866,
-    "pbr": 1.0617447,
-    "roe": 9.49,
-    "div": 3.0575539568345325,
-    "growth": 9.700000000000001,
-    "cap": 332960858112.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
   {
    "code": "1419",
    "name": "タマホーム",
@@ -45,18 +16,18 @@
    "sector": "建設業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 22）",
-   "close": 2028.0,
-   "change": 1.501501501501501,
-   "turnover": 641918740.0,
-   "cost": 202800.0,
+   "reason": "売られすぎ（RSI 23）",
+   "close": 2036.0,
+   "change": 0.2461841457410241,
+   "turnover": 660359475.0,
+   "cost": 203600.0,
    "fund": {
-    "per": 90.25869,
-    "pbr": 2.8496828,
+    "per": 82.295876,
+    "pbr": 2.5982776,
     "roe": 3.007,
-    "div": 6.41025641025641,
+    "div": 6.385068762278978,
     "growth": -5.1,
-    "cap": 64730558464.0
+    "cap": 59019890688.0
    },
    "checks": {
     "per": false,
@@ -75,17 +46,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4215.0,
-   "change": 0.11876484560569,
-   "turnover": 3170551000.0,
-   "cost": 421500.0,
+   "close": 4075.0,
+   "change": -1.6887816646562137,
+   "turnover": 3246181725.0,
+   "cost": 407500.0,
    "fund": {
-    "per": 54.89636,
-    "pbr": 3.538342,
+    "per": 58.2559,
+    "pbr": 3.7548811,
     "roe": 7.066,
-    "div": 0.4033214709371293,
+    "div": 0.98159509202454,
     "growth": 8.799999999999999,
-    "cap": 471485218816.0
+    "cap": 500738850816.0
    },
    "checks": {
     "per": false,
@@ -97,91 +68,62 @@
    "score": 1
   },
   {
-   "code": "1662",
-   "name": "石油資源開発",
-   "market": "プライム",
-   "sector": "鉱業",
+   "code": "153A",
+   "name": "カウリス",
+   "market": "グロース",
+   "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1549.0,
-   "change": 0.5191434133679396,
-   "turnover": 1921651335.0,
-   "cost": 154900.0,
+   "close": 2297.0,
+   "change": 1.4128035320088328,
+   "turnover": 829612025.0,
+   "cost": 229700.0,
    "fund": {
-    "per": 6.5171657,
-    "pbr": 0.59260225,
-    "roe": null,
-    "div": 2.905100064557779,
-    "growth": null,
-    "cap": 372784726016.0
+    "per": 45.13657,
+    "pbr": 9.5829315,
+    "roe": 23.095,
+    "div": 0.239442751414889,
+    "growth": 19.1,
+    "cap": 14577680384.0
    },
    "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": null,
+    "per": false,
+    "pbr": false,
+    "roe": true,
     "div": false,
-    "growth": null
+    "growth": true
    },
    "score": 2
   },
   {
-   "code": "167A",
-   "name": "リョーサン菱洋ホールディングス",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3095.0,
-   "change": -0.1612903225806428,
-   "turnover": 499090975.0,
-   "cost": 309500.0,
-   "fund": {
-    "per": 16.14306,
-    "pbr": 0.91418934,
-    "roe": 5.8520004,
-    "div": 4.523424878836833,
-    "growth": 19.8,
-    "cap": 126518476800.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "1720",
-   "name": "東急建設",
-   "market": "プライム",
+   "code": "1847",
+   "name": "イチケン",
+   "market": "スタンダード",
    "sector": "建設業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1196.0,
-   "change": 0.25146689019279744,
-   "turnover": 428942100.0,
-   "cost": 119600.0,
+   "close": 3170.0,
+   "change": 0.6349206349206327,
+   "turnover": 163277050.0,
+   "cost": 317000.0,
    "fund": {
-    "per": 9.226792,
-    "pbr": 1.072528,
-    "roe": 12.2200005,
-    "div": 3.678929765886288,
-    "growth": -7.7,
-    "cap": 121442131968.0
+    "per": 5.1183515,
+    "pbr": 1.0391947,
+    "roe": 22.438,
+    "div": 3.8643533123028395,
+    "growth": 25.4,
+    "cap": 46017937408.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
     "div": true,
-    "growth": false
+    "growth": true
    },
-   "score": 4
+   "score": 5
   },
   {
    "code": "1853",
@@ -192,8 +134,8 @@
    "kind": "caution",
    "reason": "買われすぎ（RSI 94）",
    "close": 562.0,
-   "change": -0.1776198934280604,
-   "turnover": 203310605.0,
+   "change": 0.0,
+   "turnover": 207112435.0,
    "cost": 56200.0,
    "fund": {
     "per": 15.938742,
@@ -213,24 +155,24 @@
    "score": 2
   },
   {
-   "code": "1879",
-   "name": "新日本建設",
+   "code": "2053",
+   "name": "中部飼料",
    "market": "プライム",
-   "sector": "建設業",
+   "sector": "食料品",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2117.0,
-   "change": 0.9056244041944606,
-   "turnover": 244855955.0,
-   "cost": 211700.0,
+   "close": 2003.0,
+   "change": -0.9396636993076135,
+   "turnover": 111068000.0,
+   "cost": 200300.0,
    "fund": {
-    "per": 7.685973,
-    "pbr": 0.9365868,
-    "roe": 12.828999999999999,
-    "div": 3.6844591402928675,
-    "growth": 8.5,
-    "cap": 131016499200.0
+    "per": 7.0115867,
+    "pbr": 0.74806243,
+    "roe": 11.373999999999999,
+    "div": 3.794308537194209,
+    "growth": 11.4,
+    "cap": 55389593600.0
    },
    "checks": {
     "per": true,
@@ -242,62 +184,62 @@
    "score": 5
   },
   {
-   "code": "1882",
-   "name": "東亜道路工業",
+   "code": "2121",
+   "name": "ＭＩＸＩ",
    "market": "プライム",
-   "sector": "建設業",
+   "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1517.0,
-   "change": 0.46357615894039306,
-   "turnover": 417945185.0,
-   "cost": 151700.0,
+   "reason": "出来高1.7倍で1年来高値を更新",
+   "close": 4185.0,
+   "change": 1.454545454545464,
+   "turnover": 1202222775.0,
+   "cost": 418500.0,
    "fund": {
-    "per": 21.43627,
-    "pbr": 1.4320884,
-    "roe": 6.7940004,
-    "div": 5.932762030323006,
-    "growth": 1.3,
-    "cap": 73516269568.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "2154",
-   "name": "オープンアップグループ",
-   "market": "プライム",
-   "sector": "サービス業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2047.0,
-   "change": 0.3923491907797949,
-   "turnover": 346177870.0,
-   "cost": 204700.0,
-   "fund": {
-    "per": 14.868653,
-    "pbr": 2.1833894,
-    "roe": 15.155,
-    "div": 4.885197850512945,
-    "growth": 2.6,
-    "cap": 171194761216.0
+    "per": 12.058954,
+    "pbr": 1.374001,
+    "roe": 10.86,
+    "div": 4.540023894862605,
+    "growth": 35.6,
+    "cap": 264508932096.0
    },
    "checks": {
     "per": true,
-    "pbr": false,
+    "pbr": true,
     "roe": true,
     "div": true,
     "growth": true
    },
-   "score": 4
+   "score": 5
+  },
+  {
+   "code": "2127",
+   "name": "日本Ｍ＆Ａセンターホールディングス",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "pre",
+   "reason": "ボリンジャー -1.0σ、5日平均が25日平均まであと1.1%（上向き）",
+   "close": 619.7000122070312,
+   "change": 0.14544674075909203,
+   "turnover": 959651352.9244995,
+   "cost": 61970.001220703125,
+   "fund": {
+    "per": 15.881599,
+    "pbr": 3.8496423,
+    "roe": 25.298,
+    "div": 4.195578423082851,
+    "growth": -0.5,
+    "cap": 196670963712.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": false
+   },
+   "score": 2
   },
   {
    "code": "218A",
@@ -307,17 +249,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 747.0,
-   "change": -1.1904761904761862,
-   "turnover": 140098280.0,
-   "cost": 74700.0,
+   "close": 787.0,
+   "change": 5.779569892473124,
+   "turnover": 143626175.0,
+   "cost": 78700.0,
    "fund": {
     "per": null,
-    "pbr": 10.726873,
+    "pbr": 12.111979,
     "roe": -72.963995,
     "div": null,
     "growth": -11.3,
-    "cap": 13875666944.0
+    "cap": 15667359744.0
    },
    "checks": {
     "per": null,
@@ -329,35 +271,6 @@
    "score": 0
   },
   {
-   "code": "2211",
-   "name": "不二家",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2424.0,
-   "change": -0.6557377049180357,
-   "turnover": 156754810.0,
-   "cost": 242400.0,
-   "fund": {
-    "per": 51.984634,
-    "pbr": 1.0526961,
-    "roe": 2.411,
-    "div": 1.2376237623762376,
-    "growth": 3.5000000000000004,
-    "cap": 62789124096.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
    "code": "2296",
    "name": "伊藤ハム米久ホールディングス",
    "market": "プライム",
@@ -365,46 +278,46 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4745.0,
-   "change": -0.41972717733472775,
-   "turnover": 612757400.0,
-   "cost": 474500.0,
+   "close": 4730.0,
+   "change": 0.10582010582009804,
+   "turnover": 603684175.0,
+   "cost": 473000.0,
    "fund": {
-    "per": 13.790624,
-    "pbr": 0.9259503,
-    "roe": 6.865,
-    "div": 3.1612223393045316,
-    "growth": -5.4,
-    "cap": 272118988800.0
+    "per": 14.737497,
+    "pbr": 0.9204093,
+    "roe": 6.3020000000000005,
+    "div": 3.171247357293869,
+    "growth": 5.2,
+    "cap": 268508250112.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": false,
     "div": true,
-    "growth": false
+    "growth": true
    },
-   "score": 3
+   "score": 4
   },
   {
-   "code": "2331",
-   "name": "ＡＬＳＯＫ",
+   "code": "2326",
+   "name": "デジタルアーツ",
    "market": "プライム",
-   "sector": "サービス業",
+   "sector": "情報・通信業",
    "fav": false,
    "kind": "caution",
-   "reason": "買われすぎ（RSI 80）",
-   "close": 1488.5,
-   "change": 1.1552837240910607,
-   "turnover": 3028219002.5,
-   "cost": 148850.0,
+   "reason": "買われすぎ（RSI 75）",
+   "close": 6790.0,
+   "change": -0.14705882352941124,
+   "turnover": 948551700.0,
+   "cost": 679000.0,
    "fund": {
-    "per": 18.011776,
-    "pbr": 1.8062731,
-    "roe": 10.0389995,
-    "div": 2.35136042996305,
-    "growth": 11.799999999999999,
-    "cap": 700682731520.0
+    "per": 23.558393,
+    "pbr": 4.712902,
+    "roe": 21.33,
+    "div": 1.4727540500736376,
+    "growth": 21.7,
+    "cap": 91152211968.0
    },
    "checks": {
     "per": false,
@@ -414,35 +327,6 @@
     "growth": true
    },
    "score": 2
-  },
-  {
-   "code": "2354",
-   "name": "ＹＥ　ＤＩＧＩＴＡＬ",
-   "market": "スタンダード",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 767.0,
-   "change": -16.357688113413303,
-   "turnover": 141845455.0,
-   "cost": 76700.0,
-   "fund": {
-    "per": 14.151234,
-    "pbr": 1.9636563,
-    "roe": 15.527001000000002,
-    "div": 3.911342894393742,
-    "growth": -0.1,
-    "cap": 16545782784.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
-    "div": true,
-    "growth": false
-   },
-   "score": 3
   },
   {
    "code": "2354",
@@ -451,16 +335,16 @@
    "sector": "情報・通信業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 30）",
-   "close": 767.0,
-   "change": -16.357688113413303,
-   "turnover": 141845455.0,
-   "cost": 76700.0,
+   "reason": "売られすぎ（RSI 29）",
+   "close": 756.0,
+   "change": -1.4341590612777066,
+   "turnover": 154074575.0,
+   "cost": 75600.0,
    "fund": {
     "per": 14.151234,
     "pbr": 1.9636563,
     "roe": 15.527001000000002,
-    "div": 3.911342894393742,
+    "div": 3.968253968253968,
     "growth": -0.1,
     "cap": 16545782784.0
    },
@@ -480,82 +364,24 @@
    "sector": "化学",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 26）",
-   "close": 385.0,
-   "change": -2.2842639593908642,
-   "turnover": 884954680.0,
-   "cost": 38500.0,
+   "reason": "売られすぎ（RSI 25）",
+   "close": 375.0,
+   "change": -1.3157894736842146,
+   "turnover": 872771680.0,
+   "cost": 37500.0,
    "fund": {
-    "per": 15.54672,
-    "pbr": 4.56083,
+    "per": 15.889831,
+    "pbr": 4.374198,
     "roe": 35.154,
     "div": null,
     "growth": 92.7,
-    "cap": 25512310784.0
+    "cap": 24468328448.0
    },
    "checks": {
     "per": false,
     "pbr": false,
     "roe": true,
     "div": null,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "2579",
-   "name": "コカ・コーラ　ボトラーズジャパンホールディングス",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4456.0,
-   "change": -0.17921146953404632,
-   "turnover": 4423552770.0,
-   "cost": 445600.0,
-   "fund": {
-    "per": 42.23542,
-    "pbr": 1.8964508,
-    "roe": 4.695,
-    "div": 1.5035906642728905,
-    "growth": -5.6000000000000005,
-    "cap": 700365733888.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": false,
-    "div": false,
-    "growth": false
-   },
-   "score": 0
-  },
-  {
-   "code": "2585",
-   "name": "ライフドリンク　カンパニー",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1291.0,
-   "change": 0.0,
-   "turnover": 1101650580.0,
-   "cost": 129100.0,
-   "fund": {
-    "per": 19.761211,
-    "pbr": 3.7556143,
-    "roe": 20.294,
-    "div": 1.1618900077459333,
-    "growth": 23.599999999999998,
-    "cap": 67037798400.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
     "growth": true
    },
    "score": 2
@@ -567,16 +393,16 @@
    "sector": "食料品",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 2692.0,
-   "change": -0.14836795252225476,
-   "turnover": 356328445.0,
-   "cost": 269200.0,
+   "reason": "売られすぎ（RSI 28）",
+   "close": 2667.0,
+   "change": -0.29906542056075125,
+   "turnover": 372604715.0,
+   "cost": 266700.0,
    "fund": {
     "per": null,
     "pbr": 1.2372125,
     "roe": -30.476999999999997,
-    "div": 1.1144130757800892,
+    "div": 1.124859392575928,
     "growth": -7.3999999999999995,
     "cap": 85482708992.0
    },
@@ -590,256 +416,24 @@
    "score": 1
   },
   {
-   "code": "2695",
-   "name": "くら寿司",
+   "code": "262A",
+   "name": "インターメスティック",
    "market": "プライム",
    "sector": "小売業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと1.7%（上向き）",
-   "close": 1686.0,
-   "change": -0.6482027106658794,
-   "turnover": 440175670.0,
-   "cost": 168600.0,
-   "fund": {
-    "per": 61.30212,
-    "pbr": 1.9492996,
-    "roe": 2.5840001,
-    "div": 0.8896797153024912,
-    "growth": 0.6,
-    "cap": 133218992128.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "2792",
-   "name": "ハニーズホールディングス",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと2.6%（上向き）",
-   "close": 1352.0,
-   "change": -0.807043286867204,
-   "turnover": 120368675.0,
-   "cost": 135200.0,
-   "fund": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null,
-    "cap": null
-   },
-   "checks": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null
-   },
-   "score": 0
-  },
-  {
-   "code": "2802",
-   "name": "味の素",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4297.0,
-   "change": -1.081952117863716,
-   "turnover": 20713850510.0,
-   "cost": 429700.0,
-   "fund": {
-    "per": 23.691788,
-    "pbr": 4.705476,
-    "roe": 20.579,
-    "div": 1.210146613916686,
-    "growth": 11.799999999999999,
-    "cap": 3596985303040.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "2914",
-   "name": "日本たばこ産業",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 6184.0,
-   "change": 1.5768725361366531,
-   "turnover": 81177176605.0,
-   "cost": 618400.0,
-   "fund": {
-    "per": 15.411861,
-    "pbr": 2.2683232,
-    "roe": 14.658,
-    "div": 2.1992238033635187,
-    "growth": null,
-    "cap": 9347637706752.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": null
-   },
-   "score": 1
-  },
-  {
-   "code": "2918",
-   "name": "わらべや日洋ホールディングス",
-   "market": "プライム",
-   "sector": "食料品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2737.0,
-   "change": 0.5880191106210964,
-   "turnover": 199468750.0,
-   "cost": 273700.0,
-   "fund": {
-    "per": 11.646622,
-    "pbr": 0.7501347,
-    "roe": 6.718,
-    "div": 4.384362440628426,
-    "growth": 0.6,
-    "cap": 46355324928.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "2980",
-   "name": "ＳＲＥホールディングス",
-   "market": "プライム",
-   "sector": "不動産業",
    "fav": false,
    "kind": "watch",
    "reason": "売られすぎ（RSI 28）",
-   "close": 1545.0,
-   "change": 0.0,
-   "turnover": 704450300.0,
-   "cost": 154500.0,
+   "close": 1360.0,
+   "change": -2.857142857142858,
+   "turnover": 396480890.0,
+   "cost": 136000.0,
    "fund": {
-    "per": 8.751623,
-    "pbr": 1.5199312,
-    "roe": 18.905,
-    "div": 1.2944983818770228,
-    "growth": 35.4,
-    "cap": 25004113920.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "3076",
-   "name": "あい　ホールディングス",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 76）",
-   "close": 3425.0,
-   "change": 0.0,
-   "turnover": 422621000.0,
-   "cost": 342500.0,
-   "fund": {
-    "per": 16.16481,
-    "pbr": 1.5629271,
-    "roe": 9.908999999999999,
-    "div": 4.087591240875913,
-    "growth": 3.0,
-    "cap": 182673211392.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "3083",
-   "name": "スターシーズ",
-   "market": "スタンダード",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 800.0,
-   "change": -2.9126213592232997,
-   "turnover": 119583815.0,
-   "cost": 80000.0,
-   "fund": {
-    "per": 31.598108,
-    "pbr": 2.1041455,
-    "roe": 6.2170000000000005,
-    "div": 1.25,
-    "growth": 729.0,
-    "cap": 9481717760.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "3176",
-   "name": "三洋貿易",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1077.0,
-   "change": -0.7373271889400956,
-   "turnover": 212282325.0,
-   "cost": 107700.0,
-   "fund": {
-    "per": 10.246407,
-    "pbr": 1.0285277,
-    "roe": 10.6879994,
-    "div": 3.3426183844011144,
-    "growth": 9.3,
-    "cap": 56529858560.0
+    "per": 10.456713,
+    "pbr": 1.4458333,
+    "roe": 14.779,
+    "div": 3.75,
+    "growth": 53.5,
+    "cap": 41726296064.0
    },
    "checks": {
     "per": true,
@@ -851,24 +445,285 @@
    "score": 5
   },
   {
-   "code": "3191",
-   "name": "ジョイフル本田",
+   "code": "2749",
+   "name": "ＪＰホールディングス",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 620.0,
+   "change": 0.3236245954692629,
+   "turnover": 106107760.0,
+   "cost": 62000.0,
+   "fund": {
+    "per": 11.8411,
+    "pbr": 2.2257643,
+    "roe": 20.283002,
+    "div": 2.1774193548387095,
+    "growth": 4.3,
+    "cap": 53117800448.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "277A",
+   "name": "グロービング",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 28）",
+   "close": 1430.0,
+   "change": -2.522154055896386,
+   "turnover": 270549370.0,
+   "cost": 143000.0,
+   "fund": {
+    "per": 15.860691,
+    "pbr": 5.162082,
+    "roe": 44.783001999999996,
+    "div": 2.993006993006993,
+    "growth": 20.8,
+    "cap": 41002094592.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "2782",
+   "name": "セリア",
+   "market": "スタンダード",
+   "sector": "小売業",
+   "fav": false,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 28）",
+   "close": 3640.0,
+   "change": -8.65746549560853,
+   "turnover": 1772387525.0,
+   "cost": 364000.0,
+   "fund": {
+    "per": 14.667365,
+    "pbr": 2.3173938,
+    "roe": 18.509999999999998,
+    "div": 2.197802197802198,
+    "growth": 13.4,
+    "cap": 228124180480.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "2914",
+   "name": "日本たばこ産業",
+   "market": "プライム",
+   "sector": "食料品",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 6052.0,
+   "change": -1.944264419961117,
+   "turnover": 80769395510.0,
+   "cost": 605200.0,
+   "fund": {
+    "per": 17.715591,
+    "pbr": 2.6073868,
+    "roe": 14.658,
+    "div": 2.247191011235955,
+    "growth": null,
+    "cap": 10744900878336.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": null
+   },
+   "score": 1
+  },
+  {
+   "code": "3003",
+   "name": "ヒューリック",
+   "market": "プライム",
+   "sector": "不動産業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1917.0,
+   "change": -1.0835913312693513,
+   "turnover": 4835398040.0,
+   "cost": 191700.0,
+   "fund": {
+    "per": 11.81947,
+    "pbr": 1.531051,
+    "roe": 13.449,
+    "div": 3.808033385498174,
+    "growth": 27.400000000000002,
+    "cap": 1455615901696.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "3034",
+   "name": "クオールホールディングス",
+   "market": "プライム",
+   "sector": "小売業",
+   "fav": false,
+   "kind": "pre",
+   "reason": "ボリンジャー -1.4σ、5日平均が25日平均まであと2.5%（上向き）",
+   "close": 2300.0,
+   "change": -2.871621621621623,
+   "turnover": 203438945.0,
+   "cost": 230000.0,
+   "fund": {
+    "per": 10.122349,
+    "pbr": 1.4263619,
+    "roe": 16.966,
+    "div": 2.782608695652174,
+    "growth": 2.0,
+    "cap": 84259504128.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "3046",
+   "name": "ジンズホールディングス",
    "market": "プライム",
    "sector": "小売業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2332.0,
-   "change": 0.7778738115816752,
-   "turnover": 308415245.0,
-   "cost": 233200.0,
+   "close": 6990.0,
+   "change": 1.011560693641611,
+   "turnover": 1219603000.0,
+   "cost": 699000.0,
    "fund": {
-    "per": 15.647169,
-    "pbr": 1.1172496,
-    "roe": 7.263,
-    "div": 3.6020583190394513,
-    "growth": 6.800000000000001,
-    "cap": 140917047296.0
+    "per": 20.57153,
+    "pbr": 4.3721466,
+    "roe": 22.576999999999998,
+    "div": 1.9742489270386268,
+    "growth": 11.3,
+    "cap": 163157180416.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "3093",
+   "name": "トレジャー・ファクトリー",
+   "market": "プライム",
+   "sector": "小売業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1783.0,
+   "change": -3.045133224578578,
+   "turnover": 180507770.0,
+   "cost": 178300.0,
+   "fund": {
+    "per": 12.447026,
+    "pbr": 3.1030657,
+    "roe": 27.451999999999998,
+    "div": 2.467750981491868,
+    "growth": 14.099999999999998,
+    "cap": 42699268096.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "3139",
+   "name": "ラクト・ジャパン",
+   "market": "プライム",
+   "sector": "卸売業",
+   "fav": false,
+   "kind": "pre",
+   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと2.7%（上向き）",
+   "close": 3310.0,
+   "change": 0.6079027355623046,
+   "turnover": 201861200.0,
+   "cost": 331000.0,
+   "fund": {
+    "per": 9.371196,
+    "pbr": 0.9857827,
+    "roe": 11.0640004,
+    "div": 3.9879154078549846,
+    "growth": 11.600000000000001,
+    "cap": 33135112192.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 5
+  },
+  {
+   "code": "3151",
+   "name": "バイタルケーエスケー・ホールディングス",
+   "market": "プライム",
+   "sector": "卸売業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 1461.0,
+   "change": 0.4123711340206171,
+   "turnover": 154191060.0,
+   "cost": 146100.0,
+   "fund": {
+    "per": 24.758516,
+    "pbr": 0.60148036,
+    "roe": 2.605,
+    "div": 4.791238877481177,
+    "growth": 2.1,
+    "cap": 68770734080.0
    },
    "checks": {
     "per": false,
@@ -880,17 +735,75 @@
    "score": 3
   },
   {
+   "code": "3167",
+   "name": "ＴＯＫＡＩホールディングス",
+   "market": "プライム",
+   "sector": "卸売業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 1309.0,
+   "change": -0.30464584920030235,
+   "turnover": 339371420.0,
+   "cost": 130900.0,
+   "fund": {
+    "per": 14.387777,
+    "pbr": 1.5997634,
+    "roe": 11.6960004,
+    "div": 2.9029793735676086,
+    "growth": 6.5,
+    "cap": 165048516608.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "3237",
+   "name": "イントランス",
+   "market": "グロース",
+   "sector": "不動産業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 61.0,
+   "change": 3.3898305084745672,
+   "turnover": 340428950.0,
+   "cost": 6100.0,
+   "fund": {
+    "per": null,
+    "pbr": 7.6031413,
+    "roe": -29.817,
+    "div": null,
+    "growth": -28.1,
+    "cap": 2836035328.0
+   },
+   "checks": {
+    "per": null,
+    "pbr": false,
+    "roe": false,
+    "div": null,
+    "growth": false
+   },
+   "score": 0
+  },
+  {
    "code": "3350",
    "name": "メタプラネット",
    "market": "スタンダード",
    "sector": "その他金融業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 20）",
-   "close": 121.0,
-   "change": -13.571428571428568,
-   "turnover": 3405257480.0,
-   "cost": 12100.0,
+   "reason": "売られすぎ（RSI 24）",
+   "close": 131.0,
+   "change": 3.149606299212593,
+   "turnover": 3639671430.0,
+   "cost": 13100.0,
    "fund": {
     "per": null,
     "pbr": 0.39229533,
@@ -909,75 +822,17 @@
    "score": 1
   },
   {
-   "code": "3360",
-   "name": "シップヘルスケアホールディングス",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.0σ、5日平均が25日平均まであと2.8%（上向き）",
-   "close": 2443.5,
-   "change": 0.5969534787978681,
-   "turnover": 557959247.5,
-   "cost": 244350.0,
-   "fund": {
-    "per": 17.328356,
-    "pbr": 1.5502216,
-    "roe": 9.2259996,
-    "div": 2.6601186822181297,
-    "growth": 8.0,
-    "cap": 223271206912.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "3393",
-   "name": "スターティアホールディングス",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3190.0,
-   "change": 1.2698412698412653,
-   "turnover": 164953750.0,
-   "cost": 319000.0,
-   "fund": {
-    "per": 12.662014,
-    "pbr": 3.3838766,
-    "roe": 32.406,
-    "div": 2.1003134796238245,
-    "growth": 14.6,
-    "cap": 29685008384.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
    "code": "341A",
    "name": "トヨコー",
    "market": "グロース",
    "sector": "建設業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 23）",
-   "close": 676.0,
-   "change": -9.261744966442953,
-   "turnover": 231457005.0,
-   "cost": 67600.0,
+   "reason": "売られすぎ（RSI 24）",
+   "close": 677.0,
+   "change": 1.6516516516516422,
+   "turnover": 234262930.0,
+   "cost": 67700.0,
    "fund": {
     "per": 18.219461,
     "pbr": 3.0851078,
@@ -996,35 +851,6 @@
    "score": 2
   },
   {
-   "code": "3563",
-   "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 5568.0,
-   "change": -1.9718309859154903,
-   "turnover": 17528881900.0,
-   "cost": 556800.0,
-   "fund": {
-    "per": 34.815735,
-    "pbr": 9.688789,
-    "roe": 30.099999999999998,
-    "div": 0.8081896551724138,
-    "growth": null,
-    "cap": 1277481844736.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": null
-   },
-   "score": 1
-  },
-  {
    "code": "3628",
    "name": "データホライゾン",
    "market": "グロース",
@@ -1034,7 +860,7 @@
    "reason": "買われすぎ（RSI 96）",
    "close": 1862.0,
    "change": 0.0,
-   "turnover": 105588600.0,
+   "turnover": 112275170.0,
    "cost": 186200.0,
    "fund": {
     "per": null,
@@ -1054,53 +880,53 @@
    "score": 1
   },
   {
-   "code": "3660",
-   "name": "アイスタイル",
+   "code": "3632",
+   "name": "グリーホールディングス",
    "market": "プライム",
    "sector": "情報・通信業",
    "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 333.0,
-   "change": -0.5970149253731294,
-   "turnover": 533387985.0,
-   "cost": 33300.0,
+   "kind": "buy",
+   "reason": "出来高1.7倍で1年来高値を更新",
+   "close": 537.0,
+   "change": 6.336633663366342,
+   "turnover": 526941025.0,
+   "cost": 53700.0,
    "fund": {
-    "per": 139.58333,
-    "pbr": 1.658104,
-    "roe": 3.528,
-    "div": 1.2012012012012012,
-    "growth": 6.4,
-    "cap": 31710496768.0
+    "per": 30.546076,
+    "pbr": 1.0033014,
+    "roe": 3.147,
+    "div": 5.121042830540038,
+    "growth": -7.000000000000001,
+    "cap": 92278415360.0
    },
    "checks": {
     "per": false,
-    "pbr": false,
+    "pbr": true,
     "roe": false,
-    "div": false,
-    "growth": true
+    "div": true,
+    "growth": false
    },
-   "score": 1
+   "score": 2
   },
   {
-   "code": "3687",
-   "name": "フィックスターズ",
+   "code": "3661",
+   "name": "エムアップホールディングス",
    "market": "プライム",
    "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1630.0,
-   "change": -4.845300642148276,
-   "turnover": 940751365.0,
-   "cost": 163000.0,
+   "close": 945.0,
+   "change": 0.6389776357827559,
+   "turnover": 472058370.0,
+   "cost": 94500.0,
    "fund": {
-    "per": 22.22573,
-    "pbr": 4.6035485,
-    "roe": 21.749,
-    "div": 2.6993865030674846,
-    "growth": 7.5,
-    "cap": 45482987520.0
+    "per": 23.275864,
+    "pbr": 6.8246813,
+    "roe": 32.461,
+    "div": 2.5396825396825395,
+    "growth": 29.9,
+    "cap": 66021924864.0
    },
    "checks": {
     "per": false,
@@ -1118,16 +944,16 @@
    "sector": "情報・通信業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 1883.0,
-   "change": 0.15957446808509967,
-   "turnover": 274036245.0,
-   "cost": 188300.0,
+   "reason": "売られすぎ（RSI 28）",
+   "close": 1872.0,
+   "change": -0.10672358591248265,
+   "turnover": 278246495.0,
+   "cost": 187200.0,
    "fund": {
     "per": 5.3278923,
     "pbr": 1.3538709,
     "roe": 28.303,
-    "div": 9.559214020180564,
+    "div": 9.615384615384617,
     "growth": 43.0,
     "cap": 21175904256.0
    },
@@ -1141,33 +967,33 @@
    "score": 5
   },
   {
-   "code": "3747",
-   "name": "インタートレード",
+   "code": "3798",
+   "name": "ＵＬＳグループ",
    "market": "スタンダード",
    "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 469.0,
-   "change": 4.454342984409809,
-   "turnover": 129723210.0,
-   "cost": 46900.0,
+   "close": 495.0,
+   "change": -1.0000000000000009,
+   "turnover": 145048545.0,
+   "cost": 49500.0,
    "fund": {
-    "per": 38.40304,
-    "pbr": 2.4601445,
-    "roe": 6.658,
-    "div": null,
-    "growth": 11.4,
-    "cap": 2902962176.0
+    "per": 13.819096,
+    "pbr": 2.1559985,
+    "roe": 17.52,
+    "div": 1.6565656565656566,
+    "growth": 10.4,
+    "cap": 28202813440.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": false,
-    "roe": false,
-    "div": null,
+    "roe": true,
+    "div": false,
     "growth": true
    },
-   "score": 1
+   "score": 3
   },
   {
    "code": "3858",
@@ -1175,19 +1001,19 @@
    "market": "スタンダード",
    "sector": "情報・通信業",
    "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 619.0,
-   "change": 19.267822736030826,
-   "turnover": 686815395.0,
-   "cost": 61900.0,
+   "kind": "caution",
+   "reason": "買われすぎ（RSI 76）",
+   "close": 719.0,
+   "change": 16.155088852988687,
+   "turnover": 1028787170.0,
+   "cost": 71900.0,
    "fund": {
     "per": null,
-    "pbr": 2.0095708,
-    "roe": -25.122,
+    "pbr": 3.9725072,
+    "roe": -25.030002,
     "div": null,
-    "growth": -12.0,
-    "cap": 4141717760.0
+    "growth": -1.9,
+    "cap": 7519937024.0
    },
    "checks": {
     "per": null,
@@ -1199,17 +1025,46 @@
    "score": 0
   },
   {
+   "code": "3880",
+   "name": "大王製紙",
+   "market": "プライム",
+   "sector": "パルプ・紙",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1034.0,
+   "change": -0.48123195380173067,
+   "turnover": 348221475.0,
+   "cost": 103400.0,
+   "fund": {
+    "per": 18.872057,
+    "pbr": 0.6668554,
+    "roe": 4.5819998,
+    "div": 1.3539651837524178,
+    "growth": 3.5999999999999996,
+    "cap": 159469174784.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": true,
+    "roe": false,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
    "code": "3900",
    "name": "クラウドワークス",
    "market": "グロース",
    "sector": "情報・通信業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 21）",
-   "close": 349.0,
-   "change": -1.1331444759206777,
-   "turnover": 156701665.0,
-   "cost": 34900.0,
+   "reason": "売られすぎ（RSI 20）",
+   "close": 340.0,
+   "change": -1.7341040462427793,
+   "turnover": 165168025.0,
+   "cost": 34000.0,
    "fund": {
     "per": 81.651375,
     "pbr": 0.84709466,
@@ -1228,174 +1083,29 @@
    "score": 1
   },
   {
-   "code": "3941",
-   "name": "レンゴー",
-   "market": "プライム",
-   "sector": "パルプ・紙",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1545.5,
-   "change": 2.827677977378573,
-   "turnover": 1606165975.0,
-   "cost": 154550.0,
-   "fund": {
-    "per": 13.238888,
-    "pbr": 0.7107325,
-    "roe": 5.7410000000000005,
-    "div": 3.2351989647363313,
-    "growth": 10.6,
-    "cap": 349423599616.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "402A",
-   "name": "アクセルスペースホールディングス",
-   "market": "グロース",
-   "sector": "輸送用機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 191.0,
-   "change": -4.5000000000000036,
-   "turnover": 239014270.0,
-   "cost": 19100.0,
-   "fund": {
-    "per": null,
-    "pbr": 2.5145767,
-    "roe": -83.523005,
-    "div": null,
-    "growth": 208.4,
-    "cap": 10669184000.0
-   },
-   "checks": {
-    "per": null,
-    "pbr": false,
-    "roe": false,
-    "div": null,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "4043",
-   "name": "トクヤマ",
-   "market": "プライム",
-   "sector": "化学",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3600.0,
-   "change": -0.4149377593360981,
-   "turnover": 1643508120.0,
-   "cost": 360000.0,
-   "fund": {
-    "per": 11.972716,
-    "pbr": 0.8226756,
-    "roe": 6.844,
-    "div": 4.444444444444445,
-    "growth": 13.5,
-    "cap": 237156810752.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "4062",
-   "name": "イビデン",
-   "market": "プライム",
-   "sector": "電気機器",
-   "fav": true,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 5866.0,
-   "change": -3.0733641771315323,
-   "turnover": 169080648195.0,
-   "cost": 586600.0,
-   "fund": {
-    "per": 34.497528,
-    "pbr": 4.3792515,
-    "roe": 14.124999999999998,
-    "div": 0.34094783498124787,
-    "growth": 42.1,
-    "cap": 2666100686848.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4071",
-   "name": "プラスアルファ・コンサルティング",
+   "code": "3915",
+   "name": "テラスカイ",
    "market": "プライム",
    "sector": "情報・通信業",
    "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 1859.0,
-   "change": -0.32171581769436797,
-   "turnover": 566543860.0,
-   "cost": 185900.0,
-   "fund": {
-    "per": 15.421609,
-    "pbr": 4.507259,
-    "roe": 32.479998,
-    "div": 2.6896180742334588,
-    "growth": 14.399999999999999,
-    "cap": 80725172224.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4095",
-   "name": "日本パーカライジング",
-   "market": "プライム",
-   "sector": "化学",
-   "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1715.0,
-   "change": 0.23378141437755406,
-   "turnover": 342808560.0,
-   "cost": 171500.0,
+   "close": 2045.0,
+   "change": 1.1374876360039643,
+   "turnover": 191855045.0,
+   "cost": 204500.0,
    "fund": {
-    "per": 14.080554,
-    "pbr": 0.8813417,
-    "roe": 6.5910003999999995,
-    "div": 2.9154518950437316,
-    "growth": 5.8999999999999995,
-    "cap": 178354208768.0
+    "per": 12.904651,
+    "pbr": 1.9176706,
+    "roe": 15.149000000000001,
+    "div": 0.8312958435207823,
+    "growth": 25.4,
+    "cap": 26398654464.0
    },
    "checks": {
     "per": true,
-    "pbr": true,
-    "roe": false,
+    "pbr": false,
+    "roe": true,
     "div": false,
     "growth": true
    },
@@ -1408,11 +1118,11 @@
    "sector": "情報・通信業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 19）",
-   "close": 216.0,
-   "change": -1.3698630136986356,
-   "turnover": 836566890.0,
-   "cost": 21600.0,
+   "reason": "売られすぎ（RSI 21）",
+   "close": 224.0,
+   "change": 3.703703703703698,
+   "turnover": 848573310.0,
+   "cost": 22400.0,
    "fund": {
     "per": 20.913242,
     "pbr": 2.1180758,
@@ -1431,236 +1141,62 @@
    "score": 2
   },
   {
-   "code": "4182",
-   "name": "三菱瓦斯化学",
+   "code": "4221",
+   "name": "大倉工業",
    "market": "プライム",
    "sector": "化学",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3151.0,
-   "change": -0.9430996541967884,
-   "turnover": 4486808087.5,
-   "cost": 315100.0,
+   "close": 5120.0,
+   "change": 1.3861386138613874,
+   "turnover": 254780525.0,
+   "cost": 512000.0,
    "fund": {
-    "per": null,
-    "pbr": 0.86988795,
-    "roe": -3.37,
-    "div": 3.490955252300857,
-    "growth": 25.7,
-    "cap": 579217457152.0
-   },
-   "checks": {
-    "per": null,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "4194",
-   "name": "ビジョナル",
-   "market": "プライム",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 10180.0,
-   "change": 1.9937881975753857,
-   "turnover": 1108711085.0,
-   "cost": 1018000.0,
-   "fund": {
-    "per": 19.695246,
-    "pbr": 4.2240286,
-    "roe": 24.232,
-    "div": null,
-    "growth": 22.7,
-    "cap": 364744900608.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": null,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4212",
-   "name": "積水樹脂",
-   "market": "プライム",
-   "sector": "化学",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2747.0,
-   "change": -0.29038112522685733,
-   "turnover": 200457480.0,
-   "cost": 274700.0,
-   "fund": {
-    "per": 13.1862545,
-    "pbr": 0.7785227,
-    "roe": 6.001,
-    "div": 3.2034947215143794,
-    "growth": -1.0999999999999999,
-    "cap": 77639696384.0
+    "per": 8.876867,
+    "pbr": 0.86593443,
+    "roe": 10.0880004,
+    "div": 3.28125,
+    "growth": 34.0,
+    "cap": 57880825856.0
    },
    "checks": {
     "per": true,
     "pbr": true,
-    "roe": false,
+    "roe": true,
     "div": true,
-    "growth": false
+    "growth": true
    },
-   "score": 3
+   "score": 5
   },
   {
-   "code": "421A",
-   "name": "ムービン・ストラテジック・キャリア",
+   "code": "4260",
+   "name": "ハイブリッドテクノロジーズ",
    "market": "グロース",
-   "sector": "サービス業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3275.0,
-   "change": 0.3062787136294043,
-   "turnover": 293326035.0,
-   "cost": 327500.0,
-   "fund": {
-    "per": 14.855423,
-    "pbr": 4.360825,
-    "roe": null,
-    "div": null,
-    "growth": 69.8,
-    "cap": 23334240256.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": null,
-    "div": null,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4272",
-   "name": "日本化薬",
-   "market": "プライム",
-   "sector": "化学",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1867.0,
-   "change": 0.2416107382550381,
-   "turnover": 925429752.5,
-   "cost": 186700.0,
-   "fund": {
-    "per": 10.126255,
-    "pbr": 0.91955644,
-    "roe": null,
-    "div": 3.6957686127477234,
-    "growth": null,
-    "cap": 253415309312.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": null,
-    "div": true,
-    "growth": null
-   },
-   "score": 3
-  },
-  {
-   "code": "4288",
-   "name": "アズジェント",
-   "market": "スタンダード",
    "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 599.0,
-   "change": 12.172284644194754,
-   "turnover": 150060715.0,
-   "cost": 59900.0,
+   "close": 334.0,
+   "change": 19.285714285714285,
+   "turnover": 352958180.0,
+   "cost": 33400.0,
    "fund": {
-    "per": 17.553019,
-    "pbr": 1.2202839,
-    "roe": 22.186,
-    "div": 0.8347245409015025,
-    "growth": -7.1,
-    "cap": 2052748160.0
+    "per": null,
+    "pbr": 3.3736012,
+    "roe": -40.678,
+    "div": null,
+    "growth": 190.3,
+    "cap": 3772018432.0
    },
    "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": false
-   },
-   "score": 2
-  },
-  {
-   "code": "4307",
-   "name": "野村総合研究所",
-   "market": "プライム",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 79）",
-   "close": 7470.0,
-   "change": 3.419631731967332,
-   "turnover": 17272260505.0,
-   "cost": 747000.0,
-   "fund": {
-    "per": 178.522,
-    "pbr": 10.453663,
-    "roe": 5.116,
-    "div": 1.2315930388219545,
-    "growth": 9.0,
-    "cap": 4011551621120.0
-   },
-   "checks": {
-    "per": false,
+    "per": null,
     "pbr": false,
     "roe": false,
-    "div": false,
+    "div": null,
     "growth": true
    },
    "score": 1
-  },
-  {
-   "code": "4344",
-   "name": "ソースネクスト",
-   "market": "プライム",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 30）",
-   "close": 79.0,
-   "change": -2.4691358024691357,
-   "turnover": 136172010.0,
-   "cost": 7900.0,
-   "fund": {
-    "per": null,
-    "pbr": 2.0964901,
-    "roe": null,
-    "div": null,
-    "growth": null,
-    "cap": 11203513344.0
-   },
-   "checks": {
-    "per": null,
-    "pbr": false,
-    "roe": null,
-    "div": null,
-    "growth": null
-   },
-   "score": 0
   },
   {
    "code": "4347",
@@ -1672,7 +1208,7 @@
    "reason": "買われすぎ（RSI 81）",
    "close": 2496.0,
    "change": 0.04008016032064354,
-   "turnover": 205809295.0,
+   "turnover": 199086740.0,
    "cost": 249600.0,
    "fund": {
     "per": 20.085333,
@@ -1692,227 +1228,111 @@
    "score": 1
   },
   {
-   "code": "4375",
-   "name": "セーフィー",
-   "market": "グロース",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 646.0,
-   "change": 1.7322834645669305,
-   "turnover": 131751655.0,
-   "cost": 64600.0,
-   "fund": {
-    "per": 72.14724,
-    "pbr": 3.5522692,
-    "roe": 4.887,
-    "div": null,
-    "growth": 18.3,
-    "cap": 32818143232.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": false,
-    "div": null,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "438A",
-   "name": "インフキュリオン",
-   "market": "グロース",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 28）",
-   "close": 561.0,
-   "change": 1.6304347826086918,
-   "turnover": 140528045.0,
-   "cost": 56100.0,
-   "fund": {
-    "per": 89.655174,
-    "pbr": 2.1134698,
-    "roe": null,
-    "div": null,
-    "growth": 9.0,
-    "cap": 12081097728.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": null,
-    "div": null,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "4498",
-   "name": "サイバートラスト",
-   "market": "グロース",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2572.0,
-   "change": 17.442922374429216,
-   "turnover": 4148516875.0,
-   "cost": 257200.0,
-   "fund": {
-    "per": 24.945116,
-    "pbr": 3.7930553,
-    "roe": 16.686001,
-    "div": 0.5443234836702955,
-    "growth": 14.000000000000002,
-    "cap": 29749032960.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4527",
-   "name": "ロート製薬",
+   "code": "4362",
+   "name": "日本精化",
    "market": "プライム",
-   "sector": "医薬品",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 2693.0,
-   "change": 0.6728971962616903,
-   "turnover": 4513066485.0,
-   "cost": 269300.0,
-   "fund": {
-    "per": 19.321331,
-    "pbr": 2.0885406,
-    "roe": 10.613999999999999,
-    "div": 1.856665428889714,
-    "growth": 6.2,
-    "cap": 658919849984.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "4565",
-   "name": "ネクセラファーマ",
-   "market": "プライム",
-   "sector": "医薬品",
-   "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 77）",
-   "close": 2238.0,
-   "change": 2.5194686211635453,
-   "turnover": 4136701885.0,
-   "cost": 223800.0,
-   "fund": {
-    "per": null,
-    "pbr": 3.148332,
-    "roe": -8.309,
-    "div": null,
-    "growth": 30.8,
-    "cap": 202725851136.0
-   },
-   "checks": {
-    "per": null,
-    "pbr": false,
-    "roe": false,
-    "div": null,
-    "growth": true
-   },
-   "score": 1
-  },
-  {
-   "code": "4577",
-   "name": "ダイト",
-   "market": "プライム",
-   "sector": "医薬品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1318.0,
-   "change": -0.9767092411720468,
-   "turnover": 134479840.0,
-   "cost": 131800.0,
-   "fund": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null,
-    "cap": null
-   },
-   "checks": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null
-   },
-   "score": 0
-  },
-  {
-   "code": "4628",
-   "name": "エスケー化研",
-   "market": "スタンダード",
    "sector": "化学",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 10760.0,
-   "change": 1.1278195488721776,
-   "turnover": 199668800.0,
-   "cost": 1076000.0,
+   "close": 2499.0,
+   "change": 2.208588957055224,
+   "turnover": 115053760.0,
+   "cost": 249900.0,
    "fund": {
-    "per": 9.89266,
-    "pbr": 0.81774855,
-    "roe": 8.591999999999999,
-    "div": 1.6728624535315983,
-    "growth": 21.2,
-    "cap": 144344072192.0
+    "per": 11.936378,
+    "pbr": 1.040138,
+    "roe": 9.034,
+    "div": 4.121648659463785,
+    "growth": -5.800000000000001,
+    "cap": 54210945024.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
-    "div": false,
-    "growth": true
+    "div": true,
+    "growth": false
    },
    "score": 4
   },
   {
-   "code": "4658",
-   "name": "日本空調サービス",
+   "code": "4543",
+   "name": "テルモ",
    "market": "プライム",
-   "sector": "サービス業",
+   "sector": "精密機器",
    "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 76）",
-   "close": 1675.0,
-   "change": 1.2696493349455773,
-   "turnover": 266637910.0,
-   "cost": 167500.0,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 2502.0,
+   "change": -1.824602707474987,
+   "turnover": 16585233677.5,
+   "cost": 250200.0,
    "fund": {
-    "per": 14.144567,
-    "pbr": 1.7270116,
-    "roe": 13.171,
-    "div": 3.5522388059701497,
-    "growth": 8.5,
-    "cap": 56711593984.0
+    "per": 32.48507,
+    "pbr": 2.3097055,
+    "roe": 7.487000000000001,
+    "div": 1.4388489208633095,
+    "growth": 13.700000000000001,
+    "cap": 3691033657344.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": false,
+    "div": false,
+    "growth": true
+   },
+   "score": 1
+  },
+  {
+   "code": "4570",
+   "name": "免疫生物研究所",
+   "market": "グロース",
+   "sector": "医薬品",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 889.0,
+   "change": 4.465334900117512,
+   "turnover": 204456870.0,
+   "cost": 88900.0,
+   "fund": {
+    "per": 22.141966,
+    "pbr": 4.1943655,
+    "roe": 20.612,
+    "div": 0.843644544431946,
+    "growth": 1.0999999999999999,
+    "cap": 8279664128.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "4595",
+   "name": "ミズホメディー",
+   "market": "スタンダード",
+   "sector": "医薬品",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 1708.0,
+   "change": -0.5241700640652325,
+   "turnover": 167189650.0,
+   "cost": 170800.0,
+   "fund": {
+    "per": 9.536039,
+    "pbr": 1.772643,
+    "roe": 19.386,
+    "div": 5.85480093676815,
+    "growth": 20.0,
+    "cap": 32535093248.0
    },
    "checks": {
     "per": true,
@@ -1924,59 +1344,233 @@
    "score": 4
   },
   {
-   "code": "4694",
-   "name": "ビー・エム・エル",
+   "code": "4666",
+   "name": "パーク２４",
    "market": "プライム",
-   "sector": "サービス業",
+   "sector": "不動産業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1815.0,
+   "change": -0.05506607929515184,
+   "turnover": 1399552722.5,
+   "cost": 181500.0,
+   "fund": {
+    "per": 7.98415,
+    "pbr": 2.642317,
+    "roe": 40.388000000000005,
+    "div": 3.581267217630854,
+    "growth": -0.7000000000000001,
+    "cap": 311328276480.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": false
+   },
+   "score": 3
+  },
+  {
+   "code": "4674",
+   "name": "クレスコ",
+   "market": "プライム",
+   "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3980.0,
-   "change": 1.2722646310432628,
-   "turnover": 343232800.0,
-   "cost": 398000.0,
+   "close": 1931.0,
+   "change": -0.15511892450879028,
+   "turnover": 147871145.0,
+   "cost": 193100.0,
    "fund": {
-    "per": 17.503054,
-    "pbr": 1.0984603,
-    "roe": 6.158,
-    "div": 3.1407035175879394,
-    "growth": 2.7,
-    "cap": 139626414080.0
+    "per": 14.742709,
+    "pbr": 2.256719,
+    "roe": 16.314,
+    "div": 3.6250647332988093,
+    "growth": 14.2,
+    "cap": 76135464960.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "4751",
+   "name": "サイバーエージェント",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1302.5,
+   "change": -0.19157088122605526,
+   "turnover": 5025721867.5,
+   "cost": 130250.0,
+   "fund": {
+    "per": 16.277182,
+    "pbr": 3.0968916,
+    "roe": 18.958999000000002,
+    "div": 3.378119001919386,
+    "growth": 15.4,
+    "cap": 654443806720.0
    },
    "checks": {
     "per": false,
-    "pbr": true,
-    "roe": false,
+    "pbr": false,
+    "roe": true,
     "div": true,
     "growth": true
    },
    "score": 3
   },
   {
-   "code": "4704",
-   "name": "トレンドマイクロ",
+   "code": "4784",
+   "name": "ＧＭＯインターネット",
    "market": "プライム",
    "sector": "情報・通信業",
    "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 76）",
-   "close": 8625.0,
-   "change": 4.697742170429708,
-   "turnover": 10577882735.0,
-   "cost": 862500.0,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 28）",
+   "close": 342.0,
+   "change": -0.8695652173912993,
+   "turnover": 652643245.0,
+   "cost": 34200.0,
    "fund": {
-    "per": 33.693253,
-    "pbr": 8.485453,
-    "roe": 24.159001,
-    "div": 2.1449275362318843,
-    "growth": 9.4,
-    "cap": 1069229277184.0
+    "per": 15.12605,
+    "pbr": 3.006937,
+    "roe": 26.555001999999998,
+    "div": 4.678362573099415,
+    "growth": 7.3999999999999995,
+    "cap": 104052490240.0
    },
    "checks": {
     "per": false,
     "pbr": false,
     "roe": true,
-    "div": false,
+    "div": true,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "478A",
+   "name": "フツパー",
+   "market": "グロース",
+   "sector": "情報・通信業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 646.0,
+   "change": 0.9374999999999911,
+   "turnover": 181276185.0,
+   "cost": 64600.0,
+   "fund": {
+    "per": 30.864786,
+    "pbr": 3.0291948,
+    "roe": null,
+    "div": null,
+    "growth": 44.2,
+    "cap": 6597920768.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": null,
+    "div": null,
+    "growth": true
+   },
+   "score": 1
+  },
+  {
+   "code": "4828",
+   "name": "ビジネスエンジニアリング",
+   "market": "プライム",
+   "sector": "情報・通信業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 1274.0,
+   "change": 0.31496062992126816,
+   "turnover": 118600260.0,
+   "cost": 127400.0,
+   "fund": {
+    "per": 15.597453,
+    "pbr": 4.253543,
+    "roe": 30.070999999999998,
+    "div": 3.296703296703297,
+    "growth": 7.5,
+    "cap": 75959885824.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "4928",
+   "name": "ノエビアホールディングス",
+   "market": "プライム",
+   "sector": "化学",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 4525.0,
+   "change": -0.5494505494505475,
+   "turnover": 272294700.0,
+   "cost": 452500.0,
+   "fund": {
+    "per": 19.064672,
+    "pbr": 2.8539712,
+    "roe": 15.479999999999999,
+    "div": 5.127071823204419,
+    "growth": -5.0,
+    "cap": 154556841984.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": true,
+    "growth": false
+   },
+   "score": 2
+  },
+  {
+   "code": "4978",
+   "name": "リプロセル",
+   "market": "グロース",
+   "sector": "化学",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 109.0,
+   "change": 2.8301886792452935,
+   "turnover": 106372870.0,
+   "cost": 10900.0,
+   "fund": {
+    "per": null,
+    "pbr": 1.1000323,
+    "roe": -4.472,
+    "div": null,
+    "growth": 22.2,
+    "cap": 11636687872.0
+   },
+   "checks": {
+    "per": null,
+    "pbr": true,
+    "roe": false,
+    "div": null,
     "growth": true
    },
    "score": 2
@@ -1988,10 +1582,10 @@
    "sector": "化学",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 25）",
+   "reason": "売られすぎ（RSI 27）",
    "close": 579.0,
-   "change": -0.8561643835616417,
-   "turnover": 336100050.0,
+   "change": 0.34662045060658286,
+   "turnover": 343363925.0,
    "cost": 57900.0,
    "fund": {
     "per": 67.57991,
@@ -2011,33 +1605,33 @@
    "score": 3
   },
   {
-   "code": "5020",
-   "name": "ＥＮＥＯＳホールディングス",
+   "code": "4997",
+   "name": "日本農薬",
    "market": "プライム",
-   "sector": "石油・石炭製品",
+   "sector": "化学",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1252.0,
-   "change": 1.049233252623094,
-   "turnover": 12253357100.0,
-   "cost": 125200.0,
+   "close": 1059.0,
+   "change": 0.4743833017077703,
+   "turnover": 141860595.0,
+   "cost": 105900.0,
    "fund": {
-    "per": 4.3611164,
-    "pbr": 0.8021209,
-    "roe": 19.625,
-    "div": 3.035143769968051,
-    "growth": 19.2,
-    "cap": 2998977691648.0
+    "per": 9.634279,
+    "pbr": 0.93831986,
+    "roe": 9.2709996,
+    "div": 4.53257790368272,
+    "growth": -7.7,
+    "cap": 82993463296.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
     "div": true,
-    "growth": true
+    "growth": false
    },
-   "score": 5
+   "score": 4
   },
   {
    "code": "5129",
@@ -2047,10 +1641,10 @@
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 217.0,
-   "change": -1.8099547511312264,
-   "turnover": 270310095.0,
-   "cost": 21700.0,
+   "close": 218.0,
+   "change": -1.3574660633484115,
+   "turnover": 270448800.0,
+   "cost": 21800.0,
    "fund": {
     "per": null,
     "pbr": 1.8591425,
@@ -2069,91 +1663,33 @@
    "score": 0
   },
   {
-   "code": "5273",
-   "name": "三谷セキサン",
-   "market": "スタンダード",
-   "sector": "ガラス・土石製品",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 2254.0,
-   "change": 0.0888099467140302,
-   "turnover": 141890635.0,
-   "cost": 225400.0,
-   "fund": {
-    "per": 11.434978,
-    "pbr": 1.3793825,
-    "roe": 12.656,
-    "div": 2.240461401952085,
-    "growth": -1.2,
-    "cap": 164196630528.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": false
-   },
-   "score": 3
-  },
-  {
-   "code": "5310",
-   "name": "東洋炭素",
-   "market": "プライム",
-   "sector": "ガラス・土石製品",
+   "code": "5246",
+   "name": "ＥＬＥＭＥＮＴＳ",
+   "market": "グロース",
+   "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 5990.0,
-   "change": -0.4983388704318914,
-   "turnover": 615149150.0,
-   "cost": 599000.0,
+   "close": 921.0,
+   "change": 1.0976948408342402,
+   "turnover": 629307445.0,
+   "cost": 92100.0,
    "fund": {
-    "per": 28.069109,
-    "pbr": 1.1908785,
-    "roe": 4.696,
-    "div": 2.4207011686143574,
-    "growth": 2.5,
-    "cap": 116185677824.0
+    "per": 71.45074,
+    "pbr": 6.28699,
+    "roe": 9.901,
+    "div": null,
+    "growth": 48.4,
+    "cap": 25074698240.0
    },
    "checks": {
     "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": false,
+    "pbr": false,
+    "roe": true,
+    "div": null,
     "growth": true
    },
    "score": 2
-  },
-  {
-   "code": "5331",
-   "name": "ノリタケ",
-   "market": "プライム",
-   "sector": "ガラス・土石製品",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2881.0,
-   "change": -0.6209037599172129,
-   "turnover": 694453650.0,
-   "cost": 288100.0,
-   "fund": {
-    "per": 9.137039,
-    "pbr": 0.8532565,
-    "roe": 10.068000000000001,
-    "div": 3.818118708781673,
-    "growth": 12.4,
-    "cap": 149633007616.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
   },
   {
    "code": "5410",
@@ -2162,18 +1698,18 @@
    "sector": "鉄鋼",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 25）",
-   "close": 2286.0,
-   "change": 0.04376367614880028,
-   "turnover": 201192985.0,
-   "cost": 228600.0,
+   "reason": "売られすぎ（RSI 27）",
+   "close": 2290.0,
+   "change": 0.6151142355008687,
+   "turnover": 205214225.0,
+   "cost": 229000.0,
    "fund": {
-    "per": 9.0210085,
-    "pbr": 0.2360471,
+    "per": 8.8928585,
+    "pbr": 0.23269388,
     "roe": 2.686,
-    "div": 5.2493438320209975,
+    "div": 5.240174672489083,
     "growth": 1.6,
-    "cap": 33373282304.0
+    "cap": 32899188736.0
    },
    "checks": {
     "per": true,
@@ -2192,15 +1728,15 @@
    "fav": false,
    "kind": "watch",
    "reason": "売られすぎ（RSI 26）",
-   "close": 1539.0,
-   "change": 0.7198952879581055,
-   "turnover": 226718800.0,
-   "cost": 153900.0,
+   "close": 1536.0,
+   "change": -0.32446463335495945,
+   "turnover": 230181825.0,
+   "cost": 153600.0,
    "fund": {
     "per": 8.734464,
     "pbr": 0.3143123,
     "roe": 4.536,
-    "div": 5.847953216374268,
+    "div": 5.859375,
     "growth": 12.5,
     "cap": 67187396608.0
    },
@@ -2214,91 +1750,149 @@
    "score": 4
   },
   {
-   "code": "5541",
-   "name": "大平洋金属",
+   "code": "5471",
+   "name": "大同特殊鋼",
    "market": "プライム",
    "sector": "鉄鋼",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2209.0,
-   "change": 3.611632270168852,
-   "turnover": 439247375.0,
-   "cost": 220900.0,
+   "close": 1865.0,
+   "change": 2.191780821917799,
+   "turnover": 1657226105.0,
+   "cost": 186500.0,
    "fund": {
-    "per": 8.456947,
-    "pbr": 0.555013,
-    "roe": 7.084,
-    "div": 6.337709370755998,
-    "growth": 14.6,
-    "cap": 34512379904.0
+    "per": 9.844806,
+    "pbr": 0.75295097,
+    "roe": 7.974,
+    "div": 2.949061662198391,
+    "growth": 17.599999999999998,
+    "cap": 372860616704.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "5592",
-   "name": "くすりの窓口",
-   "market": "グロース",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2177.0,
-   "change": 2.2065727699530413,
-   "turnover": 202497950.0,
-   "cost": 217700.0,
-   "fund": {
-    "per": 6.900129,
-    "pbr": 1.9084668,
-    "roe": 27.522000000000002,
-    "div": 1.8373909049150206,
-    "growth": 23.400000000000002,
-    "cap": 21477064704.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
     "div": false,
     "growth": true
    },
    "score": 3
   },
   {
-   "code": "5838",
-   "name": "楽天銀行",
-   "market": "プライム",
-   "sector": "銀行業",
+   "code": "581A",
+   "name": "ＧＯ",
+   "market": "グロース",
+   "sector": "情報・通信業",
    "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 28）",
-   "close": 3511.0,
-   "change": -3.6233873181443887,
-   "turnover": 17081095625.0,
-   "cost": 351100.0,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 3080.0,
+   "change": 4.51306413301662,
+   "turnover": 4364467220.0,
+   "cost": 308000.0,
    "fund": {
-    "per": 7.502832,
-    "pbr": 1.5437533,
-    "roe": 20.444000000000003,
+    "per": 27.069784,
+    "pbr": 7.127105,
+    "roe": null,
     "div": null,
-    "growth": 28.7,
-    "cap": 1476918902784.0
+    "growth": 27.3,
+    "cap": 248757747712.0
    },
    "checks": {
-    "per": true,
+    "per": false,
     "pbr": false,
-    "roe": true,
+    "roe": null,
     "div": null,
     "growth": true
    },
+   "score": 1
+  },
+  {
+   "code": "5930",
+   "name": "文化シヤッター",
+   "market": "プライム",
+   "sector": "金属製品",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1870.0,
+   "change": -0.7430997876857748,
+   "turnover": 207458170.0,
+   "cost": 187000.0,
+   "fund": {
+    "per": 10.877152,
+    "pbr": 1.0933403,
+    "roe": 10.511,
+    "div": 3.9572192513368987,
+    "growth": 6.6000000000000005,
+    "cap": 131533225984.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 5
+  },
+  {
+   "code": "5938",
+   "name": "ＬＩＸＩＬ",
+   "market": "プライム",
+   "sector": "金属製品",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1681.0,
+   "change": -0.4736530491415092,
+   "turnover": 2943936372.5,
+   "cost": 168100.0,
+   "fund": {
+    "per": 2401.4287,
+    "pbr": 0.76379377,
+    "roe": 0.042,
+    "div": 5.353955978584176,
+    "growth": 3.2,
+    "cap": 483439411200.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": true,
+    "roe": false,
+    "div": true,
+    "growth": true
+   },
    "score": 3
+  },
+  {
+   "code": "5985",
+   "name": "サンコール",
+   "market": "スタンダード",
+   "sector": "金属製品",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1611.0,
+   "change": 5.156657963446465,
+   "turnover": 2022247185.0,
+   "cost": 161100.0,
+   "fund": {
+    "per": 7.444891,
+    "pbr": 1.2731012,
+    "roe": 19.268999,
+    "div": 2.4829298572315333,
+    "growth": 24.9,
+    "cap": 48799248384.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 4
   },
   {
    "code": "6016",
@@ -2308,17 +1902,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 10060.0,
-   "change": 0.19920318725099584,
-   "turnover": 1026825550.0,
-   "cost": 1006000.0,
+   "close": 10290.0,
+   "change": 4.78615071283095,
+   "turnover": 1020365300.0,
+   "cost": 1029000.0,
    "fund": {
-    "per": 19.882885,
-    "pbr": 14.907967,
+    "per": 16.701563,
+    "pbr": 12.945399,
     "roe": 8.513,
-    "div": 0.974155069582505,
+    "div": 0.9523809523809524,
     "growth": -8.5,
-    "cap": 99345858560.0
+    "cap": 86266658816.0
    },
    "checks": {
     "per": false,
@@ -2330,62 +1924,33 @@
    "score": 1
   },
   {
-   "code": "6050",
-   "name": "イー・ガーディアン",
+   "code": "6055",
+   "name": "ジャパンマテリアル",
    "market": "プライム",
    "sector": "サービス業",
    "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 26）",
-   "close": 1020.0,
-   "change": -2.48565965583174,
-   "turnover": 118590195.0,
-   "cost": 102000.0,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 1693.0,
+   "change": 3.2946918852959195,
+   "turnover": 981912020.0,
+   "cost": 169300.0,
    "fund": {
-    "per": 21.682917,
-    "pbr": 0.97275436,
-    "roe": 4.5120000000000005,
-    "div": 8.235294117647058,
-    "growth": 10.4,
-    "cap": 11862549504.0
+    "per": 14.259243,
+    "pbr": 2.687071,
+    "roe": 20.381,
+    "div": 2.067336089781453,
+    "growth": 20.4,
+    "cap": 174025441280.0
    },
    "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "6058",
-   "name": "ベクトル",
-   "market": "プライム",
-   "sector": "サービス業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 1997.0,
-   "change": 1.5251652262328497,
-   "turnover": 1993956625.0,
-   "cost": 199700.0,
-   "fund": {
-    "per": 18.342054,
-    "pbr": 3.9082139,
-    "roe": 30.125,
-    "div": 1.8027040560841263,
-    "growth": 6.9,
-    "cap": 93715070976.0
-   },
-   "checks": {
-    "per": false,
+    "per": true,
     "pbr": false,
     "roe": true,
     "div": false,
     "growth": true
    },
-   "score": 2
+   "score": 3
   },
   {
    "code": "6062",
@@ -2396,16 +1961,16 @@
    "kind": "caution",
    "reason": "買われすぎ（RSI 87）",
    "close": 1967.0,
-   "change": 0.05086469989827869,
-   "turnover": 1150674000.0,
+   "change": 0.0,
+   "turnover": 1190980590.0,
    "cost": 196700.0,
    "fund": {
-    "per": 14.463327,
-    "pbr": 2.7441506,
+    "per": 14.470684,
+    "pbr": 2.7455463,
     "roe": 20.305999999999997,
     "div": 2.0335536349771224,
     "growth": 12.5,
-    "cap": 64251609088.0
+    "cap": 64284291072.0
    },
    "checks": {
     "per": true,
@@ -2417,24 +1982,24 @@
    "score": 3
   },
   {
-   "code": "6103",
-   "name": "オークマ",
-   "market": "プライム",
+   "code": "6125",
+   "name": "岡本工作機械製作所",
+   "market": "スタンダード",
    "sector": "機械",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3990.0,
-   "change": -0.24999999999999467,
-   "turnover": 2007203900.0,
-   "cost": 399000.0,
+   "close": 4170.0,
+   "change": 5.569620253164564,
+   "turnover": 168461700.0,
+   "cost": 417000.0,
    "fund": {
-    "per": 15.032655,
-    "pbr": 0.9410513,
-    "roe": 6.465,
-    "div": 3.007518796992481,
-    "growth": 16.3,
-    "cap": 226478702592.0
+    "per": 22.247118,
+    "pbr": 0.65183014,
+    "roe": 2.869,
+    "div": 3.8369304556354913,
+    "growth": 12.2,
+    "cap": 27561986048.0
    },
    "checks": {
     "per": false,
@@ -2444,6 +2009,35 @@
     "growth": true
    },
    "score": 3
+  },
+  {
+   "code": "6177",
+   "name": "ＡｐｐＢａｎｋ",
+   "market": "グロース",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 64.0,
+   "change": 1.5873015873015817,
+   "turnover": 102155320.0,
+   "cost": 6400.0,
+   "fund": {
+    "per": null,
+    "pbr": 2.290295,
+    "roe": null,
+    "div": null,
+    "growth": null,
+    "cap": 1614646656.0
+   },
+   "checks": {
+    "per": null,
+    "pbr": false,
+    "roe": null,
+    "div": null,
+    "growth": null
+   },
+   "score": 0
   },
   {
    "code": "6254",
@@ -2453,17 +2047,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2203.0,
-   "change": -0.6314839873703182,
-   "turnover": 2059766680.0,
-   "cost": 220300.0,
+   "close": 2288.0,
+   "change": 4.236902050113889,
+   "turnover": 2062877720.0,
+   "cost": 228800.0,
    "fund": {
-    "per": 24.014296,
-    "pbr": 2.0947073,
+    "per": 40.915596,
+    "pbr": 2.3020701,
     "roe": 5.804,
-    "div": 4.1307308216069,
+    "div": 3.977272727272727,
     "growth": 16.7,
-    "cap": 80194248704.0
+    "cap": 88086626304.0
    },
    "checks": {
     "per": false,
@@ -2475,85 +2069,85 @@
    "score": 2
   },
   {
-   "code": "6282",
-   "name": "オイレス工業",
+   "code": "6266",
+   "name": "タツモ",
    "market": "プライム",
    "sector": "機械",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2506.0,
-   "change": 0.23999999999999577,
-   "turnover": 190926855.0,
-   "cost": 250600.0,
+   "close": 2636.0,
+   "change": 5.5244195356285,
+   "turnover": 1134608060.0,
+   "cost": 263600.0,
    "fund": {
-    "per": 14.776547,
-    "pbr": 0.867289,
-    "roe": 6.1880004,
-    "div": 3.5913806863527533,
-    "growth": 2.7,
-    "cap": 68544565248.0
+    "per": 33.541164,
+    "pbr": 1.4167267,
+    "roe": 4.398,
+    "div": 1.289833080424886,
+    "growth": -18.2,
+    "cap": 38203379712.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": true,
+    "roe": false,
+    "div": false,
+    "growth": false
+   },
+   "score": 1
+  },
+  {
+   "code": "6326",
+   "name": "クボタ",
+   "market": "プライム",
+   "sector": "機械",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 2431.0,
+   "change": -1.9164817429897063,
+   "turnover": 9862642630.0,
+   "cost": 243100.0,
+   "fund": {
+    "per": 10.2660475,
+    "pbr": 0.9941016,
+    "roe": 10.293999,
+    "div": 2.13903743315508,
+    "growth": 5.1,
+    "cap": 2738259755008.0
    },
    "checks": {
     "per": true,
     "pbr": true,
-    "roe": false,
-    "div": true,
+    "roe": true,
+    "div": false,
     "growth": true
    },
    "score": 4
   },
   {
-   "code": "6287",
-   "name": "サトー",
+   "code": "6330",
+   "name": "東洋エンジニアリング",
    "market": "プライム",
-   "sector": "機械",
+   "sector": "建設業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2561.0,
-   "change": 0.07815552950372062,
-   "turnover": 251370305.0,
-   "cost": 256100.0,
+   "close": 2027.0,
+   "change": 1.7570281124497988,
+   "turnover": 3933350900.0,
+   "cost": 202700.0,
    "fund": {
-    "per": 16.895357,
-    "pbr": 0.97042394,
-    "roe": 7.537000000000001,
-    "div": 3.0456852791878175,
-    "growth": 18.0,
-    "cap": 85385175040.0
+    "per": null,
+    "pbr": 2.488509,
+    "roe": -14.637998999999999,
+    "div": 1.23334977799704,
+    "growth": 1.4000000000000001,
+    "cap": 118776520704.0
    },
    "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "6324",
-   "name": "ハーモニック・ドライブ・システムズ",
-   "market": "プライム",
-   "sector": "機械",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4291.0,
-   "change": -0.48701298701299134,
-   "turnover": 7215691150.0,
-   "cost": 429100.0,
-   "fund": {
-    "per": 82.175156,
-    "pbr": 4.2263846,
-    "roe": 5.337,
-    "div": 0.745746912141692,
-    "growth": 35.6,
-    "cap": 352670744576.0
-   },
-   "checks": {
-    "per": false,
+    "per": null,
     "pbr": false,
     "roe": false,
     "div": false,
@@ -2562,120 +2156,62 @@
    "score": 1
   },
   {
-   "code": "6327",
-   "name": "北川精機",
+   "code": "6357",
+   "name": "三精テクノロジーズ",
    "market": "スタンダード",
    "sector": "機械",
    "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 2143.0,
-   "change": -1.8772893772893817,
-   "turnover": 462831505.0,
-   "cost": 214300.0,
-   "fund": {
-    "per": 23.759792,
-    "pbr": 2.78291,
-    "roe": 16.248,
-    "div": 1.1665888940737283,
-    "growth": 180.5,
-    "cap": 17838448640.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "6339",
-   "name": "新東工業",
-   "market": "プライム",
-   "sector": "機械",
-   "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1094.0,
-   "change": 3.696682464454981,
-   "turnover": 118319765.0,
-   "cost": 109400.0,
+   "close": 2379.0,
+   "change": 1.8407534246575263,
+   "turnover": 125671920.0,
+   "cost": 237900.0,
    "fund": {
-    "per": null,
-    "pbr": 0.45780882,
-    "roe": -11.166,
-    "div": 4.387568555758683,
-    "growth": -1.0,
-    "cap": 53621002240.0
-   },
-   "checks": {
-    "per": null,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": false
-   },
-   "score": 2
-  },
-  {
-   "code": "6345",
-   "name": "アイチ　コーポレーション",
-   "market": "プライム",
-   "sector": "機械",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1286.0,
-   "change": 0.31201248049921304,
-   "turnover": 157175700.0,
-   "cost": 128600.0,
-   "fund": {
-    "per": 13.319194,
-    "pbr": 1.0843403,
-    "roe": 8.781999,
-    "div": 4.89891135303266,
-    "growth": -21.099999999999998,
-    "cap": 81085849600.0
+    "per": 8.363803,
+    "pbr": 0.8215951,
+    "roe": 10.401,
+    "div": 3.9932744850777633,
+    "growth": 18.2,
+    "cap": 42254635008.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
     "div": true,
-    "growth": false
+    "growth": true
    },
-   "score": 4
+   "score": 5
   },
   {
-   "code": "6368",
-   "name": "オルガノ",
+   "code": "6364",
+   "name": "ＡＩＲＭＡＮ",
    "market": "プライム",
    "sector": "機械",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1748.0,
-   "change": -1.1312217194570096,
-   "turnover": 3269352970.0,
-   "cost": 174800.0,
+   "close": 2062.0,
+   "change": 0.782013685239491,
+   "turnover": 107816340.0,
+   "cost": 206200.0,
    "fund": {
-    "per": 14.984055,
-    "pbr": 2.5355704,
-    "roe": 19.369,
-    "div": 2.459954233409611,
-    "growth": 17.4,
-    "cap": 378213040128.0
+    "per": 8.188064,
+    "pbr": 1.1474731,
+    "roe": 15.067,
+    "div": 5.04364694471387,
+    "growth": 21.7,
+    "cap": 54975930368.0
    },
    "checks": {
     "per": true,
-    "pbr": false,
+    "pbr": true,
     "roe": true,
-    "div": false,
+    "div": true,
     "growth": true
    },
-   "score": 3
+   "score": 5
   },
   {
    "code": "6391",
@@ -2684,16 +2220,16 @@
    "sector": "機械",
    "fav": false,
    "kind": "caution",
-   "reason": "買われすぎ（RSI 84）",
-   "close": 7940.0,
-   "change": 0.0,
-   "turnover": 223461100.0,
-   "cost": 794000.0,
+   "reason": "買われすぎ（RSI 83）",
+   "close": 7930.0,
+   "change": -0.12594458438287548,
+   "turnover": 229316000.0,
+   "cost": 793000.0,
    "fund": {
     "per": 14.982617,
     "pbr": 1.5164635,
     "roe": 10.5909996,
-    "div": 0.7556675062972292,
+    "div": 0.7566204287515763,
     "growth": 13.0,
     "cap": 13117401088.0
    },
@@ -2713,18 +2249,18 @@
    "sector": "機械",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 21）",
-   "close": 473.0,
-   "change": 0.8528784648187626,
-   "turnover": 202506705.0,
-   "cost": 47300.0,
+   "reason": "売られすぎ（RSI 17）",
+   "close": 453.0,
+   "change": -3.6170212765957444,
+   "turnover": 214644505.0,
+   "cost": 45300.0,
    "fund": {
     "per": null,
-    "pbr": 0.3103989,
+    "pbr": 0.27898556,
     "roe": -92.767,
     "div": null,
     "growth": -1.0,
-    "cap": 39055396864.0
+    "cap": 35103363072.0
    },
    "checks": {
     "per": null,
@@ -2742,11 +2278,11 @@
    "sector": "機械",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 16）",
-   "close": 144.0,
-   "change": 0.0,
-   "turnover": 141408200.0,
-   "cost": 14400.0,
+   "reason": "売られすぎ（RSI 19）",
+   "close": 147.0,
+   "change": 2.083333333333326,
+   "turnover": 147027995.0,
+   "cost": 14700.0,
    "fund": {
     "per": null,
     "pbr": 0.19433391,
@@ -2765,91 +2301,91 @@
    "score": 2
   },
   {
-   "code": "6465",
-   "name": "ホシザキ",
+   "code": "6479",
+   "name": "ミネベアミツミ",
    "market": "プライム",
-   "sector": "機械",
+   "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 5421.0,
-   "change": 1.4029180695847465,
-   "turnover": 2488662225.0,
-   "cost": 542100.0,
+   "close": 2823.0,
+   "change": 0.2841918294848922,
+   "turnover": 14500429145.0,
+   "cost": 282300.0,
    "fund": {
-    "per": 19.453772,
-    "pbr": 1.8163754,
-    "roe": 9.36,
-    "div": 2.213613724405091,
-    "growth": 9.0,
-    "cap": 715029610496.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "6469",
-   "name": "放電精密加工研究所",
-   "market": "スタンダード",
-   "sector": "機械",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2067.0,
-   "change": 0.8292682926829276,
-   "turnover": 116749355.0,
-   "cost": 206700.0,
-   "fund": {
-    "per": 16.543188,
-    "pbr": 2.1500628,
-    "roe": 13.244,
-    "div": 2.418964683115626,
-    "growth": 22.5,
-    "cap": 19537135616.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "6471",
-   "name": "日本精工",
-   "market": "プライム",
-   "sector": "機械",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 984.9000244140625,
-   "change": 0.7982856435389429,
-   "turnover": 2482312665.0775146,
-   "cost": 98490.00244140625,
-   "fund": {
-    "per": 13.549415,
-    "pbr": 0.63348913,
-    "roe": 4.954,
-    "div": 3.4521270339319265,
-    "growth": 22.3,
-    "cap": 436718993408.0
+    "per": 9.139471,
+    "pbr": 1.2204111,
+    "roe": 13.971,
+    "div": 2.1253985122210417,
+    "growth": 12.8,
+    "cap": 1133703200768.0
    },
    "checks": {
     "per": true,
     "pbr": true,
-    "roe": false,
-    "div": true,
+    "roe": true,
+    "div": false,
     "growth": true
    },
    "score": 4
+  },
+  {
+   "code": "6517",
+   "name": "デンヨー",
+   "market": "プライム",
+   "sector": "電気機器",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 3450.0,
+   "change": 0.5830903790087438,
+   "turnover": 260191525.0,
+   "cost": 345000.0,
+   "fund": {
+    "per": 10.710959,
+    "pbr": 0.8217166,
+    "roe": 8.3330005,
+    "div": 4.9275362318840585,
+    "growth": 2.1999999999999997,
+    "cap": 68795908096.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 5
+  },
+  {
+   "code": "6522",
+   "name": "アスタリスク",
+   "market": "グロース",
+   "sector": "電気機器",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 761.0,
+   "change": 15.128593040847193,
+   "turnover": 198721875.0,
+   "cost": 76100.0,
+   "fund": {
+    "per": null,
+    "pbr": 1.8263636,
+    "roe": -9.75,
+    "div": null,
+    "growth": -8.3,
+    "cap": 6998626304.0
+   },
+   "checks": {
+    "per": null,
+    "pbr": false,
+    "roe": false,
+    "div": null,
+    "growth": false
+   },
+   "score": 0
   },
   {
    "code": "6532",
@@ -2858,16 +2394,16 @@
    "sector": "サービス業",
    "fav": false,
    "kind": "caution",
-   "reason": "買われすぎ（RSI 79）",
-   "close": 14980.0,
-   "change": 1.4561462919065349,
-   "turnover": 22488760725.0,
-   "cost": 1498000.0,
+   "reason": "買われすぎ（RSI 76）",
+   "close": 14875.0,
+   "change": -1.0641835716661108,
+   "turnover": 23146705700.0,
+   "cost": 1487500.0,
    "fund": {
     "per": 51.585472,
     "pbr": 20.91891,
     "roe": 41.602,
-    "div": 0.8678237650200267,
+    "div": 0.8739495798319328,
     "growth": 41.5,
     "cap": 2140087517184.0
    },
@@ -2888,17 +2424,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2558.0,
-   "change": -3.289224952741021,
-   "turnover": 273646510.0,
-   "cost": 255800.0,
+   "close": 2734.0,
+   "change": 8.707753479125246,
+   "turnover": 312805570.0,
+   "cost": 273400.0,
    "fund": {
-    "per": 17.77871,
-    "pbr": 3.4845724,
+    "per": 24.74656,
+    "pbr": 4.491665,
     "roe": 16.625999,
-    "div": 1.4073494917904612,
+    "div": 1.3167520117044622,
     "growth": 8.6,
-    "cap": 8202689536.0
+    "cap": 10573386752.0
    },
    "checks": {
     "per": false,
@@ -2916,16 +2452,16 @@
    "sector": "電気機器",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 27）",
-   "close": 495.0,
-   "change": -2.1739130434782594,
-   "turnover": 125417720.0,
-   "cost": 49500.0,
+   "reason": "売られすぎ（RSI 30）",
+   "close": 503.0,
+   "change": 1.6161616161616266,
+   "turnover": 129264305.0,
+   "cost": 50300.0,
    "fund": {
     "per": null,
     "pbr": 1.1133468,
     "roe": null,
-    "div": 1.8181818181818181,
+    "div": 1.7892644135188867,
     "growth": null,
     "cap": 27400550400.0
    },
@@ -2939,33 +2475,62 @@
    "score": 1
   },
   {
-   "code": "6632",
-   "name": "ＪＶＣケンウッド",
+   "code": "6637",
+   "name": "寺崎電気産業",
+   "market": "スタンダード",
+   "sector": "電気機器",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 3380.0,
+   "change": 3.522205206738138,
+   "turnover": 143836525.0,
+   "cost": 338000.0,
+   "fund": {
+    "per": 10.450807,
+    "pbr": 0.73125696,
+    "roe": 7.407,
+    "div": 1.6568047337278107,
+    "growth": 26.1,
+    "cap": 41487130624.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": false,
+    "div": false,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "6638",
+   "name": "ミマキエンジニアリング",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 818.0,
-   "change": 0.1223990208078396,
-   "turnover": 673168240.0,
-   "cost": 81800.0,
+   "close": 2076.0,
+   "change": 2.0147420147420103,
+   "turnover": 290705545.0,
+   "cost": 207600.0,
    "fund": {
-    "per": 6.2346587,
-    "pbr": 0.72746503,
-    "roe": 12.195,
-    "div": 2.689486552567237,
-    "growth": 6.6000000000000005,
-    "cap": 105477816320.0
+    "per": 8.917143,
+    "pbr": 1.4092778,
+    "roe": 20.698,
+    "div": 3.0828516377649327,
+    "growth": 18.0,
+    "cap": 60153602048.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
-    "div": false,
+    "div": true,
     "growth": true
    },
-   "score": 4
+   "score": 5
   },
   {
    "code": "6668",
@@ -2975,55 +2540,55 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3615.0,
-   "change": -0.8230452674897082,
-   "turnover": 748523675.0,
-   "cost": 361500.0,
+   "close": 3625.0,
+   "change": 1.2569832402234526,
+   "turnover": 718269700.0,
+   "cost": 362500.0,
    "fund": {
-    "per": 23.020216,
-    "pbr": 2.8008122,
+    "per": 14.601039,
+    "pbr": 1.9946846,
     "roe": 14.823,
-    "div": 1.3831258644536653,
+    "div": 1.3793103448275863,
     "growth": 100.89999999999999,
-    "cap": 43451793408.0
+    "cap": 30945243136.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": false,
     "roe": true,
     "div": false,
     "growth": true
    },
-   "score": 2
+   "score": 3
   },
   {
-   "code": "6674",
-   "name": "ジーエス・ユアサ　コーポレーション",
+   "code": "6707",
+   "name": "サンケン電気",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4233.0,
-   "change": -1.535240753663647,
-   "turnover": 3024706010.0,
-   "cost": 423300.0,
+   "close": 5588.0,
+   "change": -1.2546386287329958,
+   "turnover": 1032294000.0,
+   "cost": 558800.0,
    "fund": {
-    "per": 8.3197565,
-    "pbr": 0.958021,
-    "roe": 12.740000000000002,
-    "div": 2.1261516654854713,
-    "growth": 13.0,
-    "cap": 379189493760.0
+    "per": null,
+    "pbr": 0.9513878,
+    "roe": -9.061,
+    "div": null,
+    "growth": -0.8999999999999999,
+    "cap": 111707201536.0
    },
    "checks": {
-    "per": true,
+    "per": null,
     "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": true
+    "roe": false,
+    "div": null,
+    "growth": false
    },
-   "score": 4
+   "score": 1
   },
   {
    "code": "6727",
@@ -3032,16 +2597,16 @@
    "sector": "電気機器",
    "fav": false,
    "kind": "caution",
-   "reason": "買われすぎ（RSI 75）",
-   "close": 1014.0,
-   "change": 0.0,
-   "turnover": 1639608500.0,
-   "cost": 101400.0,
+   "reason": "買われすぎ（RSI 76）",
+   "close": 1017.0,
+   "change": 0.2958579881656709,
+   "turnover": 1847496645.0,
+   "cost": 101700.0,
    "fund": {
     "per": 13.824131,
     "pbr": 3.4591806,
     "roe": 27.298000000000002,
-    "div": 2.366863905325444,
+    "div": 2.359882005899705,
     "growth": -4.3,
     "cap": 134658981888.0
    },
@@ -3055,91 +2620,33 @@
    "score": 2
   },
   {
-   "code": "6741",
-   "name": "日本信号",
+   "code": "6728",
+   "name": "アルバック",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1661.0,
-   "change": -1.4827995255041526,
-   "turnover": 361978910.0,
-   "cost": 166100.0,
+   "close": 6956.0,
+   "change": 3.6044086982424783,
+   "turnover": 3823776055.0,
+   "cost": 695600.0,
    "fund": {
-    "per": 7.3026814,
-    "pbr": 0.84609956,
-    "roe": 12.084999999999999,
-    "div": 3.6122817579771227,
-    "growth": 5.5,
-    "cap": 96550944768.0
+    "per": 16.217476,
+    "pbr": 1.4267917,
+    "roe": 9.661999,
+    "div": 2.185163887291547,
+    "growth": 39.0,
+    "cap": 342052995072.0
    },
    "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "6742",
-   "name": "京三製作所",
-   "market": "プライム",
-   "sector": "電気機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 895.0,
-   "change": -0.6659267480577102,
-   "turnover": 309949595.0,
-   "cost": 89500.0,
-   "fund": {
-    "per": 7.8296704,
-    "pbr": 0.90336996,
-    "roe": 12.1300004,
-    "div": 2.793296089385475,
-    "growth": -3.1,
-    "cap": 49254453248.0
-   },
-   "checks": {
-    "per": true,
+    "per": false,
     "pbr": true,
     "roe": true,
     "div": false,
-    "growth": false
-   },
-   "score": 3
-  },
-  {
-   "code": "6750",
-   "name": "エレコム",
-   "market": "プライム",
-   "sector": "電気機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1920.0,
-   "change": 0.0,
-   "turnover": 287378315.0,
-   "cost": 192000.0,
-   "fund": {
-    "per": 7.4360967,
-    "pbr": 1.4812508,
-    "roe": 22.225,
-    "div": 3.0208333333333335,
-    "growth": 18.4,
-    "cap": 162365849600.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
     "growth": true
    },
-   "score": 5
+   "score": 3
   },
   {
    "code": "6753",
@@ -3148,11 +2655,11 @@
    "sector": "電気機器",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 26）",
-   "close": 432.0,
-   "change": 0.0,
-   "turnover": 2086902320.0,
-   "cost": 43200.0,
+   "reason": "売られすぎ（RSI 25）",
+   "close": 423.0,
+   "change": -0.47058823529412264,
+   "turnover": 2099303230.0,
+   "cost": 42300.0,
    "fund": {
     "per": 21.804125,
     "pbr": 0.9599019,
@@ -3171,33 +2678,62 @@
    "score": 1
   },
   {
-   "code": "6817",
-   "name": "スミダコーポレーション",
+   "code": "6758",
+   "name": "ソニーグループ",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1052.0,
-   "change": 0.19047619047618536,
-   "turnover": 323582795.0,
-   "cost": 105200.0,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 4186.0,
+   "change": -1.203681850365823,
+   "turnover": 77390347035.0,
+   "cost": 418600.0,
    "fund": {
-    "per": 14.334521,
-    "pbr": 0.5178325,
-    "roe": 3.604,
-    "div": 5.038022813688213,
-    "growth": 18.5,
-    "cap": 31945605120.0
+    "per": 19.834162,
+    "pbr": 2.8590105,
+    "roe": 15.049000000000001,
+    "div": 0.8361204013377926,
+    "growth": 10.299999999999999,
+    "cap": 24341964128256.0
    },
    "checks": {
-    "per": true,
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "6770",
+   "name": "アルプスアルパイン",
+   "market": "プライム",
+   "sector": "電気機器",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1900.0,
+   "change": -0.3409388932599011,
+   "turnover": 3913800570.0,
+   "cost": 190000.0,
+   "fund": {
+    "per": 22.410946,
+    "pbr": 0.8333356,
+    "roe": 3.918,
+    "div": 3.3684210526315788,
+    "growth": 14.399999999999999,
+    "cap": 352822624256.0
+   },
+   "checks": {
+    "per": false,
     "pbr": true,
     "roe": false,
     "div": true,
     "growth": true
    },
-   "score": 4
+   "score": 3
   },
   {
    "code": "6820",
@@ -3206,16 +2742,16 @@
    "sector": "電気機器",
    "fav": false,
    "kind": "caution",
-   "reason": "買われすぎ（RSI 83）",
-   "close": 4660.0,
-   "change": 0.647948164146861,
-   "turnover": 101509450.0,
-   "cost": 466000.0,
+   "reason": "買われすぎ（RSI 81）",
+   "close": 4640.0,
+   "change": -0.6423982869379063,
+   "turnover": 110000850.0,
+   "cost": 464000.0,
    "fund": {
     "per": 17.650198,
     "pbr": 0.9088673,
     "roe": 5.35,
-    "div": 1.6094420600858368,
+    "div": 1.6163793103448276,
     "growth": 12.1,
     "cap": 66450923520.0
    },
@@ -3229,27 +2765,56 @@
    "score": 2
   },
   {
-   "code": "6905",
-   "name": "コーセル",
+   "code": "6925",
+   "name": "ウシオ電機",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1180.0,
-   "change": -0.7569386038687953,
-   "turnover": 354899260.0,
-   "cost": 118000.0,
+   "close": 3002.0,
+   "change": 3.767715174559272,
+   "turnover": 2148153437.5,
+   "cost": 300200.0,
    "fund": {
-    "per": null,
-    "pbr": 0.8943933,
-    "roe": -5.0029997,
-    "div": 4.661016949152542,
-    "growth": 54.0,
-    "cap": 46358200320.0
+    "per": 19.307951,
+    "pbr": 1.0851899,
+    "roe": 6.43,
+    "div": 2.331778814123917,
+    "growth": 26.700000000000003,
+    "cap": 238205681664.0
    },
    "checks": {
-    "per": null,
+    "per": false,
+    "pbr": true,
+    "roe": false,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "6962",
+   "name": "大真空",
+   "market": "プライム",
+   "sector": "電気機器",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 615.0,
+   "change": 1.1513157894736947,
+   "turnover": 191151320.0,
+   "cost": 61500.0,
+   "fund": {
+    "per": 23.198793,
+    "pbr": 0.5068478,
+    "roe": 2.4989999999999997,
+    "div": 4.5528455284552845,
+    "growth": 9.1,
+    "cap": 19570456576.0
+   },
+   "checks": {
+    "per": false,
     "pbr": true,
     "roe": false,
     "div": true,
@@ -3258,62 +2823,33 @@
    "score": 3
   },
   {
-   "code": "6960",
-   "name": "フクダ電子",
-   "market": "スタンダード",
-   "sector": "電気機器",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 10200.0,
-   "change": 0.0,
-   "turnover": 472711750.0,
-   "cost": 1020000.0,
-   "fund": {
-    "per": 16.287434,
-    "pbr": 1.485953,
-    "roe": 9.868,
-    "div": 1.5686274509803921,
-    "growth": -2.1,
-    "cap": 291802513408.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": false
-   },
-   "score": 2
-  },
-  {
-   "code": "6971",
-   "name": "京セラ",
+   "code": "6986",
+   "name": "双葉電子工業",
    "market": "プライム",
    "sector": "電気機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2905.5,
-   "change": -0.39424065821048737,
-   "turnover": 14809607260.0,
-   "cost": 290550.0,
+   "close": 580.0,
+   "change": 1.7543859649122862,
+   "turnover": 160551465.0,
+   "cost": 58000.0,
    "fund": {
-    "per": 22.980305,
-    "pbr": 1.0694358,
-    "roe": 4.9889997,
-    "div": 1.9273791085871623,
-    "growth": 7.7,
-    "cap": 3487726043136.0
+    "per": 13.802951,
+    "pbr": 0.28769043,
+    "roe": 1.857,
+    "div": 3.103448275862069,
+    "growth": 8.0,
+    "cap": 24600700928.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": true,
     "roe": false,
-    "div": false,
+    "div": true,
     "growth": true
    },
-   "score": 2
+   "score": 4
   },
   {
    "code": "6989",
@@ -3325,7 +2861,7 @@
    "reason": "買われすぎ（RSI 91）",
    "close": 4170.0,
    "change": 0.0,
-   "turnover": 547649555.0,
+   "turnover": 551621975.0,
    "cost": 417000.0,
    "fund": {
     "per": 30.937386,
@@ -3345,53 +2881,24 @@
    "score": 2
   },
   {
-   "code": "7011",
-   "name": "三菱重工業",
-   "market": "プライム",
-   "sector": "機械",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3027.0,
-   "change": -0.3292723081988802,
-   "turnover": 79174960777.5,
-   "cost": 302700.0,
-   "fund": {
-    "per": 29.722647,
-    "pbr": 2.8442042,
-    "roe": 14.739000999999998,
-    "div": 0.9910802775024776,
-    "growth": null,
-    "cap": 9149960159232.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": null
-   },
-   "score": 1
-  },
-  {
-   "code": "7014",
-   "name": "名村造船所",
+   "code": "7018",
+   "name": "内海造船",
    "market": "スタンダード",
    "sector": "輸送用機器",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3600.0,
-   "change": 0.4184100418409997,
-   "turnover": 3451921475.0,
-   "cost": 360000.0,
+   "close": 8500.0,
+   "change": 1.7964071856287456,
+   "turnover": 153653600.0,
+   "cost": 850000.0,
    "fund": {
-    "per": 8.901617,
-    "pbr": 1.4571961,
-    "roe": 18.993999,
-    "div": 1.8055555555555554,
-    "growth": 8.200000000000001,
-    "cap": 219428634624.0
+    "per": 5.901671,
+    "pbr": 0.9766229,
+    "roe": 18.295999,
+    "div": 0.4705882352941176,
+    "growth": 2.7,
+    "cap": 14405187584.0
    },
    "checks": {
     "per": true,
@@ -3403,24 +2910,53 @@
    "score": 4
   },
   {
+   "code": "7033",
+   "name": "マネジメントソリューションズ",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 28）",
+   "close": 1388.0,
+   "change": -0.786275911365264,
+   "turnover": 144797410.0,
+   "cost": 138800.0,
+   "fund": {
+    "per": 10.536169,
+    "pbr": 3.1656036,
+    "roe": null,
+    "div": 3.602305475504323,
+    "growth": 9.5,
+    "cap": 22170335232.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": false,
+    "roe": null,
+    "div": true,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
    "code": "7047",
    "name": "ポート",
    "market": "グロース",
    "sector": "サービス業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 30）",
-   "close": 1204.0,
-   "change": -0.3311258278145712,
-   "turnover": 574328715.0,
-   "cost": 120400.0,
+   "reason": "売られすぎ（RSI 29）",
+   "close": 1185.0,
+   "change": -1.0025062656641603,
+   "turnover": 573785720.0,
+   "cost": 118500.0,
    "fund": {
-    "per": 5.1348805,
-    "pbr": 1.2246938,
+    "per": 5.31891,
+    "pbr": 1.2685858,
     "roe": 22.191,
-    "div": 1.0797342192691028,
+    "div": 1.0970464135021099,
     "growth": 15.299999999999999,
-    "cap": 15616688128.0
+    "cap": 16176376832.0
    },
    "checks": {
     "per": true,
@@ -3438,18 +2974,18 @@
    "sector": "サービス業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 22）",
-   "close": 238.0,
-   "change": 1.2765957446808418,
-   "turnover": 129390625.0,
-   "cost": 23800.0,
+   "reason": "売られすぎ（RSI 19）",
+   "close": 230.0,
+   "change": -2.5423728813559365,
+   "turnover": 135780445.0,
+   "cost": 23000.0,
    "fund": {
-    "per": 18.998411,
-    "pbr": 0.62685895,
+    "per": 18.28299,
+    "pbr": 0.60325336,
     "roe": 3.474,
-    "div": 1.680672268907563,
+    "div": 1.7391304347826086,
     "growth": -7.6,
-    "cap": 23447033856.0
+    "cap": 22564091904.0
    },
    "checks": {
     "per": false,
@@ -3461,207 +2997,149 @@
    "score": 1
   },
   {
-   "code": "7085",
-   "name": "カーブスホールディングス",
-   "market": "プライム",
-   "sector": "サービス業",
+   "code": "7177",
+   "name": "ＧＭＯフィナンシャルホールディングス",
+   "market": "スタンダード",
+   "sector": "証券、商品先物取引業",
    "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.0σ、5日平均が25日平均まであと0.5%（上向き）",
-   "close": 1063.0,
-   "change": 0.7582938388625671,
-   "turnover": 235264310.0,
-   "cost": 106300.0,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1023.0,
+   "change": 0.7881773399014858,
+   "turnover": 278111635.0,
+   "cost": 102300.0,
    "fund": {
-    "per": 20.19912,
-    "pbr": 4.154181,
-    "roe": 22.942999999999998,
-    "div": 3.0103480714957667,
-    "growth": 20.3,
-    "cap": 93992681472.0
+    "per": 11.218335,
+    "pbr": 2.0512018,
+    "roe": 21.242,
+    "div": 7.9100684261974585,
+    "growth": 23.400000000000002,
+    "cap": 120703156224.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": false,
     "roe": true,
     "div": true,
     "growth": true
    },
-   "score": 3
+   "score": 4
   },
   {
-   "code": "7157",
-   "name": "ライフネット生命保険",
+   "code": "7241",
+   "name": "フタバ産業",
    "market": "プライム",
-   "sector": "保険業",
+   "sector": "輸送用機器",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 944.0,
+   "change": 1.505376344086029,
+   "turnover": 281579065.0,
+   "cost": 94400.0,
+   "fund": {
+    "per": 5.9528313,
+    "pbr": 0.60005504,
+    "roe": 10.673001,
+    "div": 4.872881355932203,
+    "growth": 6.3,
+    "cap": 84322164736.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 5
+  },
+  {
+   "code": "7354",
+   "name": "ダイレクトマーケティングミックス",
+   "market": "スタンダード",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 350.0,
+   "change": 2.3391812865497075,
+   "turnover": 135502845.0,
+   "cost": 35000.0,
+   "fund": {
+    "per": 8.115001,
+    "pbr": 0.9987359,
+    "roe": 13.034001,
+    "div": 2.7142857142857144,
+    "growth": 7.3,
+    "cap": 15942568960.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "7414",
+   "name": "小野建",
+   "market": "プライム",
+   "sector": "卸売業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 29）",
-   "close": 1152.0,
-   "change": -2.2900763358778664,
-   "turnover": 289156030.0,
-   "cost": 115200.0,
+   "reason": "売られすぎ（RSI 30）",
+   "close": 1204.0,
+   "change": -0.49586776859503745,
+   "turnover": 172164295.0,
+   "cost": 120400.0,
    "fund": {
-    "per": 12.845546,
-    "pbr": 1.0015421,
-    "roe": 7.621,
-    "div": null,
-    "growth": 12.3,
-    "cap": 94113865728.0
+    "per": null,
+    "pbr": 0.31511074,
+    "roe": -2.111,
+    "div": 5.730897009966777,
+    "growth": -1.4000000000000001,
+    "cap": 29443944448.0
    },
    "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": null,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "7224",
-   "name": "新明和工業",
-   "market": "プライム",
-   "sector": "輸送用機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1784.0,
-   "change": -0.11198208286674616,
-   "turnover": 262533385.0,
-   "cost": 178400.0,
-   "fund": {
-    "per": 9.217621,
-    "pbr": 0.946699,
-    "roe": 10.818,
-    "div": 3.2511210762331837,
-    "growth": 10.0,
-    "cap": 119922130944.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "7226",
-   "name": "極東開発工業",
-   "market": "プライム",
-   "sector": "輸送用機器",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.0σ、5日平均が25日平均まであと1.9%（上向き）",
-   "close": 2004.0,
-   "change": -0.3976143141153132,
-   "turnover": 410958750.0,
-   "cost": 200400.0,
-   "fund": {
-    "per": 10.693489,
-    "pbr": 0.6808855,
-    "roe": 6.370000000000001,
-    "div": 5.9880239520958085,
-    "growth": 13.100000000000001,
-    "cap": 77838147584.0
-   },
-   "checks": {
-    "per": true,
+    "per": null,
     "pbr": true,
     "roe": false,
     "div": true,
-    "growth": true
+    "growth": false
    },
-   "score": 4
+   "score": 2
   },
   {
-   "code": "7246",
-   "name": "プレス工業",
+   "code": "7459",
+   "name": "メディパルホールディングス",
    "market": "プライム",
-   "sector": "輸送用機器",
+   "sector": "卸売業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 911.0,
-   "change": 1.2222222222222134,
-   "turnover": 236090850.0,
-   "cost": 91100.0,
+   "close": 3283.0,
+   "change": -1.0250226107928806,
+   "turnover": 1296377670.0,
+   "cost": 328300.0,
    "fund": {
-    "per": 8.555511,
-    "pbr": 0.68399453,
-    "roe": 8.821,
-    "div": 5.488474204171241,
-    "growth": 4.1000000000000005,
-    "cap": 83952820224.0
+    "per": 15.562191,
+    "pbr": 1.0908263,
+    "roe": 7.4149996,
+    "div": 2.680475175144685,
+    "growth": 2.9000000000000004,
+    "cap": 672024297472.0
    },
    "checks": {
-    "per": true,
+    "per": false,
     "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "7269",
-   "name": "スズキ",
-   "market": "プライム",
-   "sector": "輸送用機器",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 2162.5,
-   "change": 1.193261581656535,
-   "turnover": 16903317157.5,
-   "cost": 216250.0,
-   "fund": {
-    "per": 7.63503,
-    "pbr": 1.1234627,
-    "roe": 15.32,
-    "div": 2.404624277456647,
-    "growth": 22.0,
-    "cap": 3976233484288.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
+    "roe": false,
     "div": false,
     "growth": true
    },
-   "score": 4
-  },
-  {
-   "code": "7419",
-   "name": "ノジマ",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1367.0,
-   "change": 0.21994134897360684,
-   "turnover": 655567400.0,
-   "cost": 136700.0,
-   "fund": {
-    "per": 7.518841,
-    "pbr": 1.4008621,
-    "roe": 21.438,
-    "div": 1.4630577907827358,
-    "growth": 11.5,
-    "cap": 376631590912.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 4
+   "score": 2
   },
   {
    "code": "7522",
@@ -3673,15 +3151,15 @@
    "reason": "買われすぎ（RSI 88）",
    "close": 1281.0,
    "change": 0.0,
-   "turnover": 662878980.0,
+   "turnover": 687667725.0,
    "cost": 128100.0,
    "fund": {
-    "per": 15.144713,
-    "pbr": 1.7058126,
+    "per": 15.1329,
+    "pbr": 1.704482,
     "roe": 13.988999999999999,
     "div": 0.78064012490242,
     "growth": 11.1,
-    "cap": 51425124352.0
+    "cap": 51385008128.0
    },
    "checks": {
     "per": false,
@@ -3693,53 +3171,24 @@
    "score": 2
   },
   {
-   "code": "7532",
-   "name": "パン・パシフィック・インターナショナルホールディングス",
+   "code": "7550",
+   "name": "ゼンショーホールディングス",
    "market": "プライム",
    "sector": "小売業",
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 782.0,
-   "change": -1.312471490867606,
-   "turnover": 10213936229.924927,
-   "cost": 78200.0,
+   "close": 12755.0,
+   "change": -2.559205500381967,
+   "turnover": 7705330125.0,
+   "cost": 1275500.0,
    "fund": {
-    "per": 20.130754,
-    "pbr": 3.1260178,
-    "roe": 16.478,
-    "div": 1.2148337595907928,
-    "growth": 10.8,
-    "cap": 2210232795136.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "7552",
-   "name": "ハピネット",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 6370.0,
-   "change": 0.15723270440251014,
-   "turnover": 2483756800.0,
-   "cost": 637000.0,
-   "fund": {
-    "per": 30.131567,
-    "pbr": 4.7982287,
-    "roe": 16.299,
-    "div": 1.4913657770800628,
-    "growth": 9.8,
-    "cap": 283697446912.0
+    "per": 37.382767,
+    "pbr": 5.51466,
+    "roe": 18.315001,
+    "div": 0.6272050176401411,
+    "growth": 12.9,
+    "cap": 1996356321280.0
    },
    "checks": {
     "per": false,
@@ -3757,16 +3206,16 @@
    "sector": "精密機器",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 18）",
-   "close": 239.0,
-   "change": -1.6460905349794275,
-   "turnover": 192193335.0,
-   "cost": 23900.0,
+   "reason": "売られすぎ（RSI 17）",
+   "close": 232.0,
+   "change": -1.276595744680853,
+   "turnover": 144834680.0,
+   "cost": 23200.0,
    "fund": {
     "per": null,
     "pbr": 0.28443232,
     "roe": -6.645,
-    "div": 7.112970711297072,
+    "div": 7.327586206896551,
     "growth": -10.2,
     "cap": 6562030592.0
    },
@@ -3787,17 +3236,17 @@
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3645.0,
-   "change": -2.278820375335122,
-   "turnover": 167562225.0,
-   "cost": 364500.0,
+   "close": 3665.0,
+   "change": 1.1034482758620623,
+   "turnover": 167171125.0,
+   "cost": 366500.0,
    "fund": {
-    "per": 17.957176,
-    "pbr": 6.4501085,
+    "per": 19.187477,
+    "pbr": 6.892026,
     "roe": 3.1689998,
-    "div": 1.646090534979424,
+    "div": 1.6371077762619373,
     "growth": 26.3,
-    "cap": 18915725312.0
+    "cap": 20211701760.0
    },
    "checks": {
     "per": false,
@@ -3809,546 +3258,111 @@
    "score": 1
   },
   {
-   "code": "7713",
-   "name": "シグマ光機",
-   "market": "スタンダード",
-   "sector": "精密機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2593.0,
-   "change": -1.2190476190476196,
-   "turnover": 208762475.0,
-   "cost": 259300.0,
-   "fund": {
-    "per": 23.5186,
-    "pbr": 1.0059025,
-    "roe": 6.005,
-    "div": 0.9641342074816814,
-    "growth": 35.0,
-    "cap": 19029796864.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "7721",
-   "name": "東京計器",
-   "market": "プライム",
-   "sector": "精密機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4830.0,
-   "change": 1.6842105263157992,
-   "turnover": 1910772325.0,
-   "cost": 483000.0,
-   "fund": {
-    "per": 14.875717,
-    "pbr": 1.3752815,
-    "roe": 9.471,
-    "div": 0.9937888198757764,
-    "growth": -1.3,
-    "cap": 63934078976.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": false
-   },
-   "score": 3
-  },
-  {
-   "code": "7729",
-   "name": "東京精密",
-   "market": "プライム",
-   "sector": "精密機器",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 12395.0,
-   "change": -0.8399999999999963,
-   "turnover": 6438891200.0,
-   "cost": 1239500.0,
-   "fund": {
-    "per": 17.140774,
-    "pbr": 2.3609917,
-    "roe": 16.048999,
-    "div": 2.5494150867285197,
-    "growth": 20.5,
-    "cap": 476929785856.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "7974",
-   "name": "任天堂",
+   "code": "7921",
+   "name": "ＴＡＫＡＲＡ　＆　ＣＯＭＰＡＮＹ",
    "market": "プライム",
    "sector": "その他製品",
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 8503.0,
-   "change": -1.5970373799328752,
-   "turnover": 87562552970.0,
-   "cost": 850300.0,
+   "close": 1404.0,
+   "change": -0.5665722379603388,
+   "turnover": 197136935.34729004,
+   "cost": 140400.0,
    "fund": {
-    "per": 20.209265,
-    "pbr": 3.2509649,
-    "roe": null,
-    "div": 2.575561566505939,
-    "growth": -9.5,
-    "cap": 9485841072128.0
+    "per": 4.9415193,
+    "pbr": 0.5383747,
+    "roe": 11.404,
+    "div": 12.82051282051282,
+    "growth": 4.7,
+    "cap": 53825130496.0
    },
    "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": null,
-    "div": false,
-    "growth": false
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": true
    },
-   "score": 0
+   "score": 5
   },
   {
-   "code": "7976",
-   "name": "三菱鉛筆",
+   "code": "7989",
+   "name": "立川ブラインド工業",
    "market": "プライム",
-   "sector": "その他製品",
+   "sector": "金属製品",
    "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 3530.0,
-   "change": 1.0014306151645114,
-   "turnover": 345626100.0,
-   "cost": 353000.0,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 2542.0,
+   "change": -0.6254886630179812,
+   "turnover": 138840310.0,
+   "cost": 254200.0,
    "fund": {
-    "per": 26.42187,
-    "pbr": 1.3084676,
-    "roe": 6.258,
-    "div": 1.501416430594901,
-    "growth": 5.8999999999999995,
-    "cap": 180283293696.0
+    "per": 15.631535,
+    "pbr": 0.883939,
+    "roe": 5.817,
+    "div": 5.507474429583006,
+    "growth": 4.3,
+    "cap": 51096588288.0
    },
    "checks": {
     "per": false,
     "pbr": true,
     "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "8015",
-   "name": "豊田通商",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 6286.0,
-   "change": -0.22222222222222365,
-   "turnover": 13283773765.0,
-   "cost": 628600.0,
-   "fund": {
-    "per": 13.519529,
-    "pbr": 2.026509,
-    "roe": 16.795999000000002,
-    "div": 1.9726376073814826,
-    "growth": 28.000000000000004,
-    "cap": 5410906439680.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
-    "div": false,
+    "div": true,
     "growth": true
    },
    "score": 3
   },
   {
-   "code": "8065",
-   "name": "佐藤商事",
+   "code": "8059",
+   "name": "第一実業",
    "market": "プライム",
    "sector": "卸売業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2636.0,
-   "change": 1.2677679600461067,
-   "turnover": 140280540.0,
-   "cost": 263600.0,
+   "close": 3170.0,
+   "change": -0.9375000000000022,
+   "turnover": 132084525.0,
+   "cost": 317000.0,
    "fund": {
-    "per": 8.695652,
-    "pbr": 0.6980114,
-    "roe": 8.708,
-    "div": 4.17298937784522,
-    "growth": 11.1,
-    "cap": 54796120064.0
+    "per": 11.342493,
+    "pbr": 1.0635711,
+    "roe": 10.068000000000001,
+    "div": 3.974763406940063,
+    "growth": -13.900000000000002,
+    "cap": 98117328896.0
    },
    "checks": {
     "per": true,
     "pbr": true,
     "roe": true,
     "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "8074",
-   "name": "ＹＵＡＳＡ",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 6150.0,
-   "change": 0.654664484451728,
-   "turnover": 187932400.0,
-   "cost": 615000.0,
-   "fund": {
-    "per": 10.47938,
-    "pbr": 1.0353931,
-    "roe": 10.737000400000001,
-    "div": 3.8048780487804876,
-    "growth": 12.8,
-    "cap": 127189762048.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "8097",
-   "name": "三愛オブリ",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2409.0,
-   "change": 1.4743049705139066,
-   "turnover": 552203625.0,
-   "cost": 240900.0,
-   "fund": {
-    "per": 12.646961,
-    "pbr": 1.1984334,
-    "roe": 9.783,
-    "div": 4.151100041511,
-    "growth": 2.0,
-    "cap": 142191034368.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "8117",
-   "name": "中央自動車工業",
-   "market": "スタンダード",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 1977.0,
-   "change": 0.0,
-   "turnover": 345325570.0,
-   "cost": 197700.0,
-   "fund": {
-    "per": 11.24442,
-    "pbr": 1.6767857,
-    "roe": 15.754000000000001,
-    "div": 3.338391502276176,
-    "growth": 17.0,
-    "cap": 111104524288.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": false,
-    "roe": true,
-    "div": true,
-    "growth": true
+    "growth": false
    },
    "score": 4
   },
   {
-   "code": "8129",
-   "name": "東邦ホールディングス",
-   "market": "プライム",
-   "sector": "卸売業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 4060.0,
-   "change": 1.0201542672306552,
-   "turnover": 505572720.0,
-   "cost": 406000.0,
-   "fund": {
-    "per": 17.393753,
-    "pbr": 0.97404736,
-    "roe": 5.691,
-    "div": 4.433497536945813,
-    "growth": 4.8,
-    "cap": 262490030080.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "8179",
-   "name": "ロイヤルホールディングス",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 75）",
-   "close": 1744.0,
-   "change": 0.6347374495095259,
-   "turnover": 762389325.0,
-   "cost": 174400.0,
-   "fund": {
-    "per": 29.465569,
-    "pbr": 2.823524,
-    "roe": 10.2110006,
-    "div": 1.0034403669724772,
-    "growth": 3.5000000000000004,
-    "cap": 161910243328.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "8281",
-   "name": "ゼビオホールディングス",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 1116.0,
-   "change": -0.17889087656529634,
-   "turnover": 121438275.0,
-   "cost": 111600.0,
-   "fund": {
-    "per": 121.896164,
-    "pbr": 0.37329903,
-    "roe": 0.096000003,
-    "div": 3.136200716845878,
-    "growth": 6.1,
-    "cap": 44692475904.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "8410",
-   "name": "セブン銀行",
+   "code": "8522",
+   "name": "名古屋銀行",
    "market": "プライム",
    "sector": "銀行業",
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 342.6000061035156,
-   "change": -0.4648477765169967,
-   "turnover": 1556864384.3296814,
-   "cost": 34260.00061035156,
+   "close": 5630.0,
+   "change": 0.5357142857142838,
+   "turnover": 782992450.0,
+   "cost": 563000.0,
    "fund": {
-    "per": 24.978418,
-    "pbr": 1.4447043,
-    "roe": 6.197,
-    "div": 3.210741332175102,
-    "growth": 5.7,
-    "cap": 405528870912.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "8570",
-   "name": "イオンフィナンシャルサービス",
-   "market": "プライム",
-   "sector": "その他金融業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと2.2%（上向き）",
-   "close": 1380.0,
-   "change": -0.5763688760806907,
-   "turnover": 912786530.0,
-   "cost": 138000.0,
-   "fund": {
-    "per": 13.516408,
-    "pbr": 0.65615493,
-    "roe": 6.4399999999999995,
-    "div": 3.8405797101449277,
-    "growth": 14.899999999999999,
-    "cap": 299654217728.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "8584",
-   "name": "ジャックス",
-   "market": "プライム",
-   "sector": "その他金融業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.3σ、5日平均が25日平均まであと2.6%（上向き）",
-   "close": 3290.0,
-   "change": -0.45385779122542047,
-   "turnover": 863493025.0,
-   "cost": 329000.0,
-   "fund": {
-    "per": 11.010045,
-    "pbr": 0.49174848,
-    "roe": 4.3740000000000006,
-    "div": 6.079027355623101,
-    "growth": 0.2,
-    "cap": 150712270848.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "8585",
-   "name": "オリエントコーポレーション",
-   "market": "プライム",
-   "sector": "その他金融業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.0σ、5日平均が25日平均まであと2.7%（上向き）",
-   "close": 755.0,
-   "change": 0.0,
-   "turnover": 410205380.0,
-   "cost": 75500.0,
-   "fund": {
-    "per": 12.771693,
-    "pbr": 0.5249311,
-    "roe": 3.975,
-    "div": 5.298013245033113,
-    "growth": 6.9,
-    "cap": 129913659392.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "8595",
-   "name": "ＪＡＦＣＯ",
-   "market": "プライム",
-   "sector": "証券、商品先物取引業",
-   "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと2.6%（上向き）",
-   "close": 2073.0,
-   "change": -0.04821600771456325,
-   "turnover": 712348300.0,
-   "cost": 207300.0,
-   "fund": {
-    "per": 20.217861,
-    "pbr": 0.8415176,
-    "roe": 4.634,
-    "div": 6.415822479498312,
-    "growth": -39.2,
-    "cap": 113376067584.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": true,
-    "growth": false
-   },
-   "score": 2
-  },
-  {
-   "code": "8624",
-   "name": "いちよし証券",
-   "market": "プライム",
-   "sector": "証券、商品先物取引業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1387.0,
-   "change": 1.093294460641392,
-   "turnover": 156722555.0,
-   "cost": 138700.0,
-   "fund": {
-    "per": 7.19122,
-    "pbr": 1.3311609,
-    "roe": 19.223000000000003,
-    "div": 6.560922855082913,
-    "growth": 9.1,
-    "cap": 42355290112.0
+    "per": 11.249651,
+    "pbr": 0.88467526,
+    "roe": 8.0649994,
+    "div": 4.262877442273535,
+    "growth": 24.7,
+    "cap": 277035188224.0
    },
    "checks": {
     "per": true,
@@ -4360,62 +3374,62 @@
    "score": 5
   },
   {
-   "code": "8698",
-   "name": "マネックスグループ",
+   "code": "8601",
+   "name": "大和証券グループ本社",
    "market": "プライム",
    "sector": "証券、商品先物取引業",
    "fav": false,
-   "kind": "watch",
-   "reason": "売られすぎ（RSI 30）",
-   "close": 526.0,
-   "change": -2.0484171322160183,
-   "turnover": 1385151280.0,
-   "cost": 52600.0,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1706.5,
+   "change": 0.946465542738828,
+   "turnover": 8629373175.0,
+   "cost": 170650.0,
    "fund": {
-    "per": 28.63136,
-    "pbr": 1.1099637,
-    "roe": 2.6180001,
-    "div": 5.855513307984791,
-    "growth": -14.799999999999999,
-    "cap": 137242607616.0
+    "per": 12.231582,
+    "pbr": 1.3391824,
+    "roe": 10.8330004,
+    "div": 4.570758863170232,
+    "growth": 215.0,
+    "cap": 2459849457664.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": true,
-    "roe": false,
+    "roe": true,
     "div": true,
-    "growth": false
+    "growth": true
    },
-   "score": 2
+   "score": 5
   },
   {
-   "code": "8699",
-   "name": "ＨＳホールディングス",
-   "market": "スタンダード",
-   "sector": "卸売業",
+   "code": "8729",
+   "name": "ソニーフィナンシャルグループ",
+   "market": "プライム",
+   "sector": "保険業",
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 1051.0,
-   "change": 0.2862595419847347,
-   "turnover": 131689060.0,
-   "cost": 105100.0,
+   "close": 143.0,
+   "change": -0.20935313703339675,
+   "turnover": 7957970743.040009,
+   "cost": 14300.0,
    "fund": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null,
-    "cap": null
+    "per": 9.88935,
+    "pbr": 1.1376112,
+    "roe": 13.625000000000002,
+    "div": 5.594405594405594,
+    "growth": -82.69999999999999,
+    "cap": 959314264064.0
    },
    "checks": {
-    "per": null,
-    "pbr": null,
-    "roe": null,
-    "div": null,
-    "growth": null
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": true,
+    "growth": false
    },
-   "score": 0
+   "score": 4
   },
   {
    "code": "8818",
@@ -4424,18 +3438,18 @@
    "sector": "不動産業",
    "fav": false,
    "kind": "watch",
-   "reason": "売られすぎ（RSI 30）",
-   "close": 848.0,
-   "change": 0.0,
-   "turnover": 398203150.0,
-   "cost": 84800.0,
+   "reason": "売られすぎ（RSI 28）",
+   "close": 841.0,
+   "change": 0.11904761904761862,
+   "turnover": 420394705.0,
+   "cost": 84100.0,
    "fund": {
-    "per": 10.031642,
-    "pbr": 0.9052961,
+    "per": 9.956198,
+    "pbr": 0.88943225,
     "roe": 9.428999600000001,
-    "div": 3.5377358490566038,
+    "div": 3.56718192627824,
     "growth": 1.2,
-    "cap": 81718362112.0
+    "cap": 80286384128.0
    },
    "checks": {
     "per": true,
@@ -4447,169 +3461,169 @@
    "score": 5
   },
   {
-   "code": "8934",
-   "name": "サンフロンティア不動産",
+   "code": "8881",
+   "name": "日神グループホールディングス",
    "market": "プライム",
    "sector": "不動産業",
    "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 2293.0,
-   "change": -0.39096437880103974,
-   "turnover": 303238290.0,
-   "cost": 229300.0,
-   "fund": {
-    "per": 7.9549866,
-    "pbr": 0.95180047,
-    "roe": 13.276,
-    "div": 3.488879197557784,
-    "growth": 9.6,
-    "cap": 128949936128.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": true,
-    "growth": true
-   },
-   "score": 5
-  },
-  {
-   "code": "9001",
-   "name": "東武鉄道",
-   "market": "プライム",
-   "sector": "陸運業",
-   "fav": false,
    "kind": "pre",
-   "reason": "ボリンジャー -1.1σ、5日平均が25日平均まであと2.3%（上向き）",
-   "close": 2836.0,
-   "change": -0.15842281288505067,
-   "turnover": 1630219797.5,
-   "cost": 283600.0,
+   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと1.0%（上向き）",
+   "close": 602.0,
+   "change": -0.49586776859503745,
+   "turnover": 122446815.0,
+   "cost": 60200.0,
    "fund": {
-    "per": 8.893693,
-    "pbr": 0.8637373,
-    "roe": 10.318,
-    "div": 2.6445698166431595,
-    "growth": -0.4,
-    "cap": 559163703296.0
+    "per": 8.151659,
+    "pbr": 0.39460763,
+    "roe": 4.869,
+    "div": 6.146179401993355,
+    "growth": -20.7,
+    "cap": 28116180992.0
    },
    "checks": {
     "per": true,
     "pbr": true,
-    "roe": true,
-    "div": false,
+    "roe": false,
+    "div": true,
     "growth": false
    },
    "score": 3
   },
   {
-   "code": "9006",
-   "name": "京浜急行電鉄",
-   "market": "プライム",
-   "sector": "陸運業",
+   "code": "8918",
+   "name": "ランド",
+   "market": "スタンダード",
+   "sector": "不動産業",
    "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.1σ、5日平均が25日平均まであと2.0%（上向き）",
-   "close": 1545.5,
-   "change": -0.7067137809187329,
-   "turnover": 1347808202.5,
-   "cost": 154550.0,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 9.0,
+   "change": 0.0,
+   "turnover": 1257084455.0,
+   "cost": 900.0,
    "fund": {
-    "per": 16.30275,
-    "pbr": 1.0774426,
-    "roe": 6.7379996,
-    "div": 2.976383047557425,
-    "growth": 7.5,
-    "cap": 401754587136.0
+    "per": 11.842106,
+    "pbr": 1.4144272,
+    "roe": 12.615000000000002,
+    "div": null,
+    "growth": 257.4,
+    "cap": 13840946176.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": true,
-    "roe": false,
-    "div": false,
+    "roe": true,
+    "div": null,
     "growth": true
    },
-   "score": 2
+   "score": 4
   },
   {
-   "code": "9020",
-   "name": "東日本旅客鉄道",
+   "code": "9022",
+   "name": "東海旅客鉄道",
    "market": "プライム",
    "sector": "陸運業",
    "fav": false,
    "kind": "sell",
    "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 3939.0,
-   "change": -1.0550113036925435,
-   "turnover": 14521834275.0,
-   "cost": 393900.0,
+   "close": 4267.0,
+   "change": -2.9344858962693343,
+   "turnover": 12178830300.0,
+   "cost": 426700.0,
    "fund": {
-    "per": 17.678312,
-    "pbr": 1.3007863,
-    "roe": 7.9479999999999995,
-    "div": 2.1325209444021325,
-    "growth": 8.0,
-    "cap": 3982224785408.0
+    "per": 7.585373,
+    "pbr": 0.75985426,
+    "roe": 10.702,
+    "div": 0.796812749003984,
+    "growth": 3.2,
+    "cap": 4051004817408.0
    },
    "checks": {
-    "per": false,
+    "per": true,
     "pbr": true,
-    "roe": false,
+    "roe": true,
     "div": false,
     "growth": true
    },
-   "score": 2
+   "score": 4
   },
   {
-   "code": "9072",
-   "name": "ニッコンホールディングス",
-   "market": "プライム",
-   "sector": "陸運業",
+   "code": "9158",
+   "name": "シーユーシー",
+   "market": "グロース",
+   "sector": "サービス業",
    "fav": false,
-   "kind": "pre",
-   "reason": "ボリンジャー -1.2σ、5日平均が25日平均まであと1.3%（上向き）",
-   "close": 4042.0,
-   "change": -0.7123556865634928,
-   "turnover": 757650140.0,
-   "cost": 404200.0,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 25）",
+   "close": 426.0,
+   "change": 3.9024390243902474,
+   "turnover": 100969320.0,
+   "cost": 42600.0,
    "fund": {
-    "per": 24.210651,
-    "pbr": 1.9253054,
-    "roe": 8.495,
-    "div": 2.770905492330529,
-    "growth": 6.0,
-    "cap": 509522444288.0
+    "per": 5.834817,
+    "pbr": 0.36988157,
+    "roe": 5.9799999999999995,
+    "div": null,
+    "growth": 9.6,
+    "cap": 12488307712.0
    },
    "checks": {
-    "per": false,
+    "per": true,
+    "pbr": true,
+    "roe": false,
+    "div": null,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "9267",
+   "name": "Ｇｅｎｋｙ　ＤｒｕｇＳｔｏｒｅｓ",
+   "market": "プライム",
+   "sector": "小売業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 3730.0,
+   "change": -2.099737532808399,
+   "turnover": 254974075.0,
+   "cost": 373000.0,
+   "fund": {
+    "per": 14.779301,
+    "pbr": 1.804786,
+    "roe": 13.038,
+    "div": 0.34852546916890076,
+    "growth": 6.2,
+    "cap": 113811628032.0
+   },
+   "checks": {
+    "per": true,
     "pbr": false,
     "roe": true,
     "div": false,
     "growth": true
    },
-   "score": 2
+   "score": 3
   },
   {
-   "code": "9142",
-   "name": "九州旅客鉄道",
+   "code": "9274",
+   "name": "ＫＰＰグループホールディングス",
    "market": "プライム",
-   "sector": "陸運業",
+   "sector": "卸売業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 3705.0,
-   "change": -0.2154591974144915,
-   "turnover": 2974484050.0,
-   "cost": 370500.0,
+   "close": 1126.0,
+   "change": 1.2589928057553879,
+   "turnover": 192866530.0,
+   "cost": 112600.0,
    "fund": {
-    "per": 12.833097,
-    "pbr": 1.1300845,
-    "roe": 9.106,
-    "div": 3.2658569500674766,
-    "growth": 0.5,
-    "cap": 571801272320.0
+    "per": 9.676865,
+    "pbr": 0.7302337,
+    "roe": 8.328000000000001,
+    "div": 3.5523978685612785,
+    "growth": 10.9,
+    "cap": 66497261568.0
    },
    "checks": {
     "per": true,
@@ -4621,62 +3635,33 @@
    "score": 5
   },
   {
-   "code": "9202",
-   "name": "ＡＮＡホールディングス",
-   "market": "プライム",
-   "sector": "空運業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 3261.0,
-   "change": 0.2767527675276771,
-   "turnover": 14247517300.0,
-   "cost": 326100.0,
-   "fund": {
-    "per": 10.655322,
-    "pbr": 1.0028939,
-    "roe": 12.413,
-    "div": 1.8399264029438822,
-    "growth": 13.100000000000001,
-    "cap": 1433374556160.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 4
-  },
-  {
-   "code": "9416",
-   "name": "ビジョン",
+   "code": "9434",
+   "name": "ソフトバンク",
    "market": "プライム",
    "sector": "情報・通信業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1104.0,
-   "change": 7.184466019417468,
-   "turnover": 342510340.0,
-   "cost": 110400.0,
+   "close": 241.0,
+   "change": 0.08305521001144012,
+   "turnover": 19076425660.70526,
+   "cost": 24100.0,
    "fund": {
-    "per": 10.358778,
-    "pbr": 2.2582426,
-    "roe": 22.881999999999998,
-    "div": 5.253623188405797,
-    "growth": 0.7000000000000001,
-    "cap": 46441398272.0
+    "per": 20.740103,
+    "pbr": 3.702907,
+    "roe": 14.991999999999999,
+    "div": 3.609958506224066,
+    "growth": 13.900000000000002,
+    "cap": 11548242214912.0
    },
    "checks": {
-    "per": true,
+    "per": false,
     "pbr": false,
     "roe": true,
     "div": true,
     "growth": true
    },
-   "score": 4
+   "score": 3
   },
   {
    "code": "9467",
@@ -4687,8 +3672,8 @@
    "kind": "watch",
    "reason": "売られすぎ（RSI 25）",
    "close": 810.0,
-   "change": -1.937046004842613,
-   "turnover": 124545275.0,
+   "change": -0.12330456226880004,
+   "turnover": 131422030.0,
    "cost": 81000.0,
    "fund": {
     "per": 9.554656,
@@ -4717,7 +3702,7 @@
    "reason": "買われすぎ（RSI 87）",
    "close": 750.0,
    "change": 0.0,
-   "turnover": 107828520.0,
+   "turnover": 110682770.0,
    "cost": 75000.0,
    "fund": {
     "per": 12.23092,
@@ -4737,24 +3722,111 @@
    "score": 4
   },
   {
-   "code": "9509",
-   "name": "北海道電力",
+   "code": "9501",
+   "name": "東京電力ホールディングス",
    "market": "プライム",
    "sector": "電気・ガス業",
    "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1079.5,
-   "change": -1.0087116001833984,
-   "turnover": 1628313852.5,
-   "cost": 107950.0,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 413.8999938964844,
+   "change": -0.31310652030970276,
+   "turnover": 10985785918.039093,
+   "cost": 41389.99938964844,
    "fund": {
-    "per": 14.157153,
-    "pbr": 0.44896838,
-    "roe": 4.433,
-    "div": 3.0569708198239924,
-    "growth": 8.3,
-    "cap": 216449875968.0
+    "per": 2.4086359,
+    "pbr": 0.19228454,
+    "roe": 9.568,
+    "div": null,
+    "growth": 3.8,
+    "cap": 663352442880.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": null,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "9505",
+   "name": "北陸電力",
+   "market": "プライム",
+   "sector": "電気・ガス業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1023.5,
+   "change": -1.9636015325670497,
+   "turnover": 644896550.0,
+   "cost": 102350.0,
+   "fund": {
+    "per": 5.67728,
+    "pbr": 0.44035104,
+    "roe": 8.217,
+    "div": 2.68685881778212,
+    "growth": 3.9,
+    "cap": 213866184704.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 4
+  },
+  {
+   "code": "9506",
+   "name": "東北電力",
+   "market": "プライム",
+   "sector": "電気・ガス業",
+   "fav": false,
+   "kind": "sell",
+   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
+   "close": 1210.5,
+   "change": -1.8646128901499748,
+   "turnover": 2776312695.0,
+   "cost": 121050.0,
+   "fund": {
+    "per": 23.484707,
+    "pbr": 0.5649829,
+    "roe": 2.5090002,
+    "div": 3.634861627426683,
+    "growth": 48.699999999999996,
+    "cap": 634015842304.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": true,
+    "roe": false,
+    "div": true,
+    "growth": true
+   },
+   "score": 3
+  },
+  {
+   "code": "9517",
+   "name": "イーレックス",
+   "market": "プライム",
+   "sector": "電気・ガス業",
+   "fav": false,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 30）",
+   "close": 623.0,
+   "change": -0.31999999999999806,
+   "turnover": 219088615.0,
+   "cost": 62300.0,
+   "fund": {
+    "per": 14.72293,
+    "pbr": 0.7284324,
+    "roe": 3.6859999999999995,
+    "div": 3.5313001605136436,
+    "growth": 30.0,
+    "cap": 49645555712.0
    },
    "checks": {
     "per": true,
@@ -4766,169 +3838,198 @@
    "score": 4
   },
   {
-   "code": "9678",
-   "name": "カナモト",
+   "code": "9519",
+   "name": "レノバ",
    "market": "プライム",
-   "sector": "サービス業",
+   "sector": "電気・ガス業",
    "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け） ＋ 出来高1.9倍で1年来高値を更新",
-   "close": 6060.0,
-   "change": 9.782608695652172,
-   "turnover": 477954600.0,
-   "cost": 606000.0,
+   "kind": "watch",
+   "reason": "売られすぎ（RSI 28）",
+   "close": 608.0,
+   "change": -2.093397745571657,
+   "turnover": 600584900.0,
+   "cost": 60800.0,
    "fund": {
-    "per": 13.967477,
-    "pbr": 1.2107688,
-    "roe": null,
-    "div": 1.8151815181518154,
-    "growth": 2.5,
-    "cap": 185711869952.0
-   },
-   "checks": {
-    "per": true,
-    "pbr": true,
-    "roe": null,
-    "div": false,
-    "growth": true
-   },
-   "score": 3
-  },
-  {
-   "code": "9682",
-   "name": "ＤＴＳ",
-   "market": "プライム",
-   "sector": "情報・通信業",
-   "fav": false,
-   "kind": "buy",
-   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 1231.0,
-   "change": 1.5676567656765616,
-   "turnover": 449052190.0,
-   "cost": 123100.0,
-   "fund": {
-    "per": 15.719929,
-    "pbr": 2.9214895,
-    "roe": 19.075,
-    "div": 3.0056864337936635,
-    "growth": -5.3,
-    "cap": 178587549696.0
+    "per": 18.661755,
+    "pbr": 0.4495432,
+    "roe": 2.6010001000000003,
+    "div": null,
+    "growth": 32.2,
+    "cap": 55024971776.0
    },
    "checks": {
     "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": true,
-    "growth": false
+    "pbr": true,
+    "roe": false,
+    "div": null,
+    "growth": true
    },
    "score": 2
   },
   {
-   "code": "9697",
-   "name": "カプコン",
-   "market": "プライム",
-   "sector": "情報・通信業",
+   "code": "9632",
+   "name": "スバル興業",
+   "market": "スタンダード",
+   "sector": "サービス業",
    "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 4345.0,
-   "change": -0.3211745813259892,
-   "turnover": 9995087725.0,
-   "cost": 434500.0,
+   "kind": "buy",
+   "reason": "出来高1.9倍で1年来高値を更新",
+   "close": 6070.0,
+   "change": 1.675041876046901,
+   "turnover": 135861450.0,
+   "cost": 607000.0,
    "fund": {
-    "per": 26.018827,
-    "pbr": 6.1009855,
-    "roe": null,
-    "div": 1.0586881472957423,
-    "growth": 41.6,
-    "cap": 1826897788928.0
+    "per": 35.42664,
+    "pbr": 2.054772,
+    "roe": 5.874,
+    "div": 1.3179571663920924,
+    "growth": 5.5,
+    "cap": 78329962496.0
    },
    "checks": {
     "per": false,
     "pbr": false,
-    "roe": null,
+    "roe": false,
     "div": false,
     "growth": true
    },
    "score": 1
   },
   {
-   "code": "9735",
-   "name": "セコム",
+   "code": "9699",
+   "name": "ニシオホールディングス",
    "market": "プライム",
    "sector": "サービス業",
    "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 76）",
-   "close": 7828.0,
-   "change": 0.5265185565686448,
-   "turnover": 11787638590.0,
-   "cost": 782800.0,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 4380.0,
+   "change": -0.5675368898978461,
+   "turnover": 273509450.0,
+   "cost": 438000.0,
    "fund": {
-    "per": 26.7843,
-    "pbr": 2.3534162,
-    "roe": 9.358,
-    "div": 1.532958610117527,
-    "growth": 6.0,
-    "cap": 3057028694016.0
+    "per": 10.544816,
+    "pbr": 0.81098646,
+    "roe": 8.712,
+    "div": 3.1735159817351595,
+    "growth": 10.9,
+    "cap": 119699161088.0
    },
    "checks": {
-    "per": false,
-    "pbr": false,
+    "per": true,
+    "pbr": true,
     "roe": true,
+    "div": true,
+    "growth": true
+   },
+   "score": 5
+  },
+  {
+   "code": "9729",
+   "name": "トーカイ",
+   "market": "プライム",
+   "sector": "サービス業",
+   "fav": false,
+   "kind": "buy",
+   "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
+   "close": 2797.0,
+   "change": 0.974729241877248,
+   "turnover": 170697955.0,
+   "cost": 279700.0,
+   "fund": {
+    "per": 14.139832,
+    "pbr": 0.9939461,
+    "roe": 7.2919995,
+    "div": 2.4669288523417947,
+    "growth": 4.2,
+    "cap": 86431531008.0
+   },
+   "checks": {
+    "per": true,
+    "pbr": true,
+    "roe": false,
     "div": false,
     "growth": true
    },
-   "score": 2
+   "score": 3
   },
   {
-   "code": "9793",
-   "name": "ダイセキ",
+   "code": "9837",
+   "name": "モリト",
    "market": "プライム",
-   "sector": "サービス業",
+   "sector": "卸売業",
    "fav": false,
    "kind": "pre",
-   "reason": "ボリンジャー -1.1σ、5日平均が25日平均まであと0.9%（上向き）",
-   "close": 3380.0,
-   "change": 0.0,
-   "turnover": 421099525.0,
-   "cost": 338000.0,
+   "reason": "ボリンジャー -1.1σ、5日平均が25日平均まであと0.7%（上向き）",
+   "close": 1774.0,
+   "change": -0.6718924972004436,
+   "turnover": 134520945.0,
+   "cost": 177400.0,
    "fund": {
-    "per": 15.722104,
-    "pbr": 1.8623765,
-    "roe": 11.6409995,
-    "div": 2.544378698224852,
-    "growth": 5.6000000000000005,
-    "cap": 160324517888.0
+    "per": 20.477896,
+    "pbr": 1.0881788,
+    "roe": 5.609,
+    "div": 4.3968432919954905,
+    "growth": 9.8,
+    "cap": 43681685504.0
    },
    "checks": {
     "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
+    "pbr": true,
+    "roe": false,
+    "div": true,
     "growth": true
    },
-   "score": 2
+   "score": 3
   },
   {
-   "code": "9830",
-   "name": "トラスコ中山",
+   "code": "9962",
+   "name": "ミスミグループ本社",
    "market": "プライム",
    "sector": "卸売業",
    "fav": false,
    "kind": "buy",
    "reason": "ゴールデンクロス（5日平均が25日平均を上抜け）",
-   "close": 2438.0,
-   "change": 0.9105960264900625,
-   "turnover": 326027640.0,
-   "cost": 243800.0,
+   "close": 3760.0,
+   "change": -0.0797236247674693,
+   "turnover": 5918867840.0,
+   "cost": 376000.0,
    "fund": {
-    "per": 9.801865,
-    "pbr": 0.82323915,
-    "roe": 8.716,
-    "div": 2.543068088597211,
-    "growth": 11.1,
-    "cap": 160151797760.0
+    "per": 19.487923,
+    "pbr": 2.5811324,
+    "roe": 13.994001,
+    "div": 1.953723404255319,
+    "growth": 33.6,
+    "cap": 977307041792.0
+   },
+   "checks": {
+    "per": false,
+    "pbr": false,
+    "roe": true,
+    "div": false,
+    "growth": true
+   },
+   "score": 2
+  },
+  {
+   "code": "9974",
+   "name": "ベルク",
+   "market": "プライム",
+   "sector": "小売業",
+   "fav": false,
+   "kind": "pre",
+   "reason": "ボリンジャー -1.3σ、5日平均が25日平均まであと0.5%（上向き）",
+   "close": 6590.0,
+   "change": -1.9345238095238138,
+   "turnover": 180134300.0,
+   "cost": 659000.0,
+   "fund": {
+    "per": 12.346836,
+    "pbr": 1.1079637,
+    "roe": 9.3219995,
+    "div": 2.0030349013657056,
+    "growth": 1.7000000000000002,
+    "cap": 137275604992.0
    },
    "checks": {
     "per": true,
@@ -4938,64 +4039,6 @@
     "growth": true
    },
    "score": 4
-  },
-  {
-   "code": "9831",
-   "name": "ヤマダホールディングス",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "caution",
-   "reason": "買われすぎ（RSI 75）",
-   "close": 868.5,
-   "change": -0.3556649463939632,
-   "turnover": 3493853209.0527344,
-   "cost": 86850.0,
-   "fund": {
-    "per": 24.635386,
-    "pbr": 0.8997393,
-    "roe": 3.7609998,
-    "div": 1.9573978123200921,
-    "growth": 8.9,
-    "cap": 579631120384.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": true,
-    "roe": false,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
-  },
-  {
-   "code": "9983",
-   "name": "ファーストリテイリング",
-   "market": "プライム",
-   "sector": "小売業",
-   "fav": false,
-   "kind": "sell",
-   "reason": "デッドクロス（5日平均が25日平均を下抜け）",
-   "close": 79870.0,
-   "change": 1.2422360248447228,
-   "turnover": 106350888350.0,
-   "cost": 7987000.0,
-   "fund": {
-    "per": 46.10598,
-    "pbr": 9.012035,
-    "roe": 22.297000999999998,
-    "div": 1.1268311005383749,
-    "growth": 14.6,
-    "cap": 25647321710592.0
-   },
-   "checks": {
-    "per": false,
-    "pbr": false,
-    "roe": true,
-    "div": false,
-    "growth": true
-   },
-   "score": 2
   }
  ]
 }
